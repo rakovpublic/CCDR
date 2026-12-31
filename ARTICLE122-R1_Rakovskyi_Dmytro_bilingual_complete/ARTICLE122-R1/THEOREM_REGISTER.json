@@ -1,0 +1,2858 @@
+{
+  "schema": "ARTICLE122_CLAIM_V1",
+  "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+  "number_of_records": 30,
+  "records": [
+    {
+      "id": "J01",
+      "title": "Actual rational Albert carrier and product",
+      "title_uk": "Справжній раціональний носій Альберта й добуток",
+      "classification": [
+        "FINITE_EXACT"
+      ],
+      "statement": "The stored 27 coordinates are a Hermitian octonion matrix, with product A∘B=(AB+BA)/2.",
+      "statement_uk": "Збережені 27 координат задають ермітову октоніонну матрицю з добутком A∘B=(AB+BA)/2.",
+      "hypotheses": "Native division-octonion multiplication/conjugation table; rational arithmetic without overflow.",
+      "hypotheses_uk": "Власна таблиця множення/спряження октоніонів із діленням; раціональна арифметика без переповнення.",
+      "proof": "This is an executable definition, not a new abstract theorem. Conjugation reverses each two-factor octonion product. Swapping matrix indices therefore sends AB to BA under adjoint, so the symmetrized matrix is Hermitian. The diagonal is rational and the six off-diagonal entries are determined by three octonions: 3+3·8=27. Commutativity follows by swapping A and B. The Jordan identity requires the additional standard Albert identity or its full coefficient certificate; it does not follow from commutativity alone.",
+      "proof_uk": "Це виконуване означення, а не нова абстрактна теорема. Спряження обертає порядок кожного двофакторного октоніонного добутку. Тому ермітове спряження переводить AB у BA, а симетризована матриця ермітова. Діагональ раціональна; решта визначається трьома октоніонами: 3+3·8=27. Комутативність очевидна з перестановки A,B. Йорданова тотожність потребує додаткової стандартної тотожності Альберта або повного коефіцієнтного сертифіката.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "jordan",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        21,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L21-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No physical meaning is implied by 27 coordinates. General identity proof not replaced by a few examples.",
+      "physical_interpretation_and_limits": "No physical meaning is implied by 27 coordinates. General identity proof not replaced by a few examples.",
+      "limitations_uk": "27 координат не задають фізичного змісту; приклади не замінюють загального доведення.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.1",
+      "supplement_locator": "A.1"
+    },
+    {
+      "id": "J02",
+      "title": "Primitive Albert Peirce dimensions and projectors",
+      "title_uk": "Розмірності й проєктори Пірса для примітивного елемента Альберта",
+      "classification": [
+        "GENERAL_PROVED",
+        "FINITE_EXACT"
+      ],
+      "statement": "For e=diag(1,0,0), L_e has eigenvalue multiplicities (1,16,10) at (1,1/2,0). P₁=2L_e²−L_e, P½=4(L_e−L_e²), P₀=I−3L_e+2L_e².",
+      "statement_uk": "Для e=diag(1,0,0) кратності власних значень (1,1/2,0) оператора L_e дорівнюють (1,16,10); проєктори: P₁=2L_e²−L_e, P½=4(L_e−L_e²), P₀=I−3L_e+2L_e².",
+      "hypotheses": "The specific rational carrier and displayed primitive diagonal idempotent; characteristic not 2.",
+      "hypotheses_uk": "Конкретний раціональний носій і наведений примітивний діагональний ідемпотент; характеристика не 2.",
+      "proof": "Direct multiplication gives L_e(a,b,c,x,y,z)=(a,0,0,x/2,y/2,0). Thus a is the 1-space, x,y give sixteen half-eigenvectors, and b,c,z give ten zero-eigenvectors. Substituting each eigenvalue into the three interpolation polynomials gives 1 on its own space and 0 on the others; their sum is I and their products vanish pairwise. This is a full coordinate proof for this carrier, not a random test.",
+      "proof_uk": "Пряме множення дає L_e(a,b,c,x,y,z)=(a,0,0,x/2,y/2,0). Координата a задає одновимірний простір; x,y — 16 напіввласних напрямів; b,c,z — 10 нульових. Кожен інтерполяційний поліном дорівнює одиниці на своєму власному значенні й нулю на інших. Їхня сума I, а попарні добутки нульові. Це повне координатне доведення для заданого носія.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "jordan",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        21,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L21-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "These are not the bi-Cayley (1,10,5) dimensions and not spatial dimensions.",
+      "physical_interpretation_and_limits": "These are not the bi-Cayley (1,10,5) dimensions and not spatial dimensions.",
+      "limitations_uk": "Це не розмірності бі-Келі (1,10,5) і не просторові розмірності.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.2",
+      "supplement_locator": "A.2"
+    },
+    {
+      "id": "J03",
+      "title": "Conditional cubic adjoint inverse",
+      "title_uk": "Умовна оберненість через кубічний приєднаний елемент",
+      "classification": [
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "If the implemented cubic residual vanishes and N(A)≠0, then A∘(A#/N(A))=1.",
+      "statement_uk": "Якщо реалізована кубічна нев’язка нульова й N(A)≠0, то A∘(A#/N(A))=1.",
+      "hypotheses": "A#=A²−t(A)A+s(A)1; A³=A∘A²; the stated zero residual.",
+      "hypotheses_uk": "A#=A²−t(A)A+s(A)1; A³=A∘A²; нульова зазначена нев’язка.",
+      "proof": "Bilinearity gives A∘A#=A³−t(A)A²+s(A)A. The zero residual says this equals N(A)1. Divide by nonzero N(A). This proves the implication and does not silently certify the cubic identity for every input. The native conventional Albert theorem supplies that stronger identity when its standard hypotheses are invoked.",
+      "proof_uk": "За білінійністю A∘A#=A³−t(A)A²+s(A)A. Нуль нев’язки означає рівність N(A)1. Ділення на ненульове N(A) дає висновок. Доведено саме імплікацію, а не автоматичне занулення нев’язки для кожного входу. Сильніше твердження потребує стандартної теореми Альберта з її гіпотезами.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "inverse",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        29,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L29-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "N=0 is rejected. Existence of residual() is not a universal certificate.",
+      "physical_interpretation_and_limits": "N=0 is rejected. Existence of residual() is not a universal certificate.",
+      "limitations_uk": "N=0 відхиляється. Наявність методу нев’язки не є універсальним сертифікатом.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.3",
+      "supplement_locator": "A.3"
+    },
+    {
+      "id": "J04",
+      "title": "Multilinear pair-identity exhaustion",
+      "title_uk": "Вичерпна перевірка мультилінійної тотожності пари",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For fixed structure tensors, a successful exact zero check on every basis five-tuple proves the multilinear Jordan-pair identity on the full carrier.",
+      "statement_uk": "Для фіксованих структурних тензорів точне занулення на кожній базисній п’ятірці доводить мультилінійну тотожність йорданової пари на всьому носії.",
+      "hypotheses": "Both signs and all basis five-tuples checked; common denominators handled exactly; no unchecked overflow.",
+      "hypotheses_uk": "Перевірено обидва знаки й усі базисні п’ятірки; знаменники враховано точно; немає невиявленого переповнення.",
+      "proof": "Let F(a,b,c,d,e) be the difference of the two sides of the pair identity. Each structure-tensor contraction is linear in each of its five arguments. Expand a=Σa_i e_i and similarly the other arguments. F is the sum of the coefficient products times F(e_i,e_j,e_k,e_l,e_m). If every latter value is zero, every F is zero. The checked integer implementation must retain exact scaling and reject overflow. A constructor not running this loop supplies no such certificate.",
+      "proof_uk": "Різниця F(a,b,c,d,e) двох частин тотожності лінійна за кожним із п’яти аргументів. Розклад кожного аргументу за базисом перетворює F на суму добутків коефіцієнтів і значень F на базисних п’ятірках. Якщо всі ці значення нульові, то F тотожно нульова. Цілочисельна реалізація повинна точно зберігати масштаб і відхиляти переповнення. Конструктор, який цикл не запускає, такого сертифіката не надає.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "JordanPairStructure",
+      "source_method": "pairIdentity",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java",
+      "source_lines": [
+        125,
+        150
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java#L125-L150",
+      "registered_operation_references": [],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/JordanPairGenericExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/BiCayleyJordanPairExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/AlbertJordanPairExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "This is a theorem about successful exhaustion, not a fresh run of the full Albert certificate in this edition.",
+      "physical_interpretation_and_limits": "This is a theorem about successful exhaustion, not a fresh run of the full Albert certificate in this edition.",
+      "limitations_uk": "Це теорема про успішний вичерпний перебір, а не новий запуск повного сертифіката Альберта в цьому виданні.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.4",
+      "supplement_locator": "A.4"
+    },
+    {
+      "id": "J05",
+      "title": "Inner-operator closure from the pair identity",
+      "title_uk": "Замкненість внутрішніх операторів із тотожності пари",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "[D(a,b),D(c,d)]=D(D(a,b)c,d)−D(c,D(b,a)d); δ(a,b)=(D(a,b),−D(b,a)) closes under commutator.",
+      "statement_uk": "[D(a,b),D(c,d)]=D(D(a,b)c,d)−D(c,D(b,a)d); δ(a,b)=(D(a,b),−D(b,a)) замкнені відносно комутатора.",
+      "hypotheses": "A certified Jordan pair over a characteristic-zero field; D(a,b)z={a,b,z}.",
+      "hypotheses_uk": "Сертифікована йорданова пара над полем характеристики нуль; D(a,b)z={a,b,z}.",
+      "proof": "Apply the pair identity to z and move D(c,d)D(a,b)z to the left. Equality on every z proves the operator identity. Apply the same identity to the opposite sign to obtain closure simultaneously on V−. Bilinearity then gives the displayed span closure. The TKK Lie algebra uses V+⊕g₀⊕V− with same-grade brackets zero, [x+,y−]=δ(x,y), and the indicated actions. Jacobi with one zero-grade entry follows from the operator identity; Jacobi with two positive and one negative follows from symmetry of the outer triple slots, and the other signs follow similarly. This proves the algebraic construction under the pair hypotheses, not the name of a real form.",
+      "proof_uk": "Застосуємо тотожність пари до z й перенесемо D(c,d)D(a,b)z ліворуч. Рівність для кожного z дає операторну тотожність; для протилежного знака отримуємо замкненість на V−. Білінійність дає замкненість оболонки. У TKK береться V+⊕g₀⊕V−, дужки однакових ненульових градацій нульові, [x+,y−]=δ(x,y). Якобі з нульовою градацією випливає з операторної тотожності, а з двома додатними й однією від’ємною — із симетрії крайніх аргументів. Це доводить конструкцію за гіпотезами пари, але не визначає дійсної форми.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "JordanPairStructure",
+      "source_method": "innerDerivations",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java",
+      "source_lines": [
+        176,
+        201
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java#L176-L201",
+      "registered_operation_references": [],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/JordanPairGenericExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/BiCayleyJordanPairExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/AlbertJordanPairExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Exceptional type and real form require additional structural certificates, not dimension alone.",
+      "physical_interpretation_and_limits": "Exceptional type and real form require additional structural certificates, not dimension alone.",
+      "limitations_uk": "Винятковий тип і дійсна форма потребують структурних сертифікатів, а не лише розмірності.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.5",
+      "supplement_locator": "A.5"
+    },
+    {
+      "id": "J06",
+      "title": "Quadratic representation is an explicit Jordan operator",
+      "title_uk": "Квадратичне представлення як явний йорданів оператор",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "U_x=2L_x²−L_{x²} is quadratic in x; U_1=I and U_e=L_e(2L_e−I)=P₁ for the displayed Albert idempotent.",
+      "statement_uk": "U_x=2L_x²−L_{x²} квадратичне за x; U_1=I та U_e=L_e(2L_e−I)=P₁ для наведеного ідемпотента Альберта.",
+      "hypotheses": "Unital Jordan product; this is a mathematical reconstruction from native multiplication, not a separately certified registry operation.",
+      "hypotheses_uk": "Унітальний йорданів добуток; математична реконструкція з власного множення, а не окремо сертифікована зареєстрована операція.",
+      "proof": "L_x is linear in x, while x² is quadratic. Thus the displayed formula is quadratic. L_1=I yields U_1=2I−I. For e²=e, U_e=2L_e²−L_e, the first Peirce projector by J02. No universal automorphism-group assertion is inferred from this calculation.",
+      "proof_uk": "L_x лінійний за x, а x² квадратичний, тому U_x квадратичний. Із L_1=I отримуємо U_1=I. За e²=e маємо U_e=2L_e²−L_e, тобто перший проєктор Пірса з J02. Твердження про повну групу автоморфізмів звідси не випливає.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "jordan",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        21,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L21-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No separate U_x registration was established; this record is a derived operator formula, not invented executable provenance.",
+      "physical_interpretation_and_limits": "No separate U_x registration was established; this record is a derived operator formula, not invented executable provenance.",
+      "limitations_uk": "Окрему реєстрацію U_x не встановлено; це виведена операторна формула.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.6",
+      "supplement_locator": "A.6"
+    },
+    {
+      "id": "J07",
+      "title": "Actual annihilator/Fock intertwining criterion",
+      "title_uk": "Справжній критерій переплітання анулятора і Фока",
+      "classification": [
+        "CONDITIONAL_PROVED",
+        "FINITE_EXACT"
+      ],
+      "statement": "An invertible parity-split creation-monomial map intertwining every Clifford generator intertwines the full represented Clifford algebra; its even part identifies the 16-dimensional chiral carriers.",
+      "statement_uk": "Оборотне парнісно розщеплене відображення мономів народження, яке переплітає всі генератори Кліффорда, переплітає всю представлену алгебру; парна частина ототожнює 16-вимірні кіральні носії.",
+      "hypotheses": "Actual pure vacuum, five-dimensional isotropic annihilator L, normalized Witt dual R, LᵀFR=I, RᵀFR=0; each generator identity checked.",
+      "hypotheses_uk": "Справжній чистий вакуум, п’ятивимірний ізотропний анулятор L, нормований дуальний репер R; LᵀFR=I, RᵀFR=0; перевірені всі генератори.",
+      "proof": "If Tρ(g_j)=σ(g_j)T for every generator, repeatedly substitute to get Tρ(g_i…g_k)=σ(g_i…g_k)T. Linear extension proves the identity for the generated algebra. Rank sixteen in each parity block makes the relevant maps isomorphisms. The source code constructs T from ordered creation monomials, rather than selecting an arbitrary equal-dimensional map. Opposite grades use the bilinear trace dual, not an antilinear κ.",
+      "proof_uk": "Із Tρ(g_j)=σ(g_j)T для кожного генератора послідовна підстановка дає рівність для будь-якого добутку генераторів. Лінійність поширює її на породжену алгебру. Ранг 16 кожного парнісного блока робить відповідні відображення ізоморфізмами. Код будує T з упорядкованих мономів народження, а не вибирає довільну матрицю тієї самої розмірності. Протилежні градації спарюються білінійним слідовим дуалом, не κ.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session110JordanBridge",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java",
+      "source_lines": [
+        29,
+        30
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java#L29-L30",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java",
+          "line": 12,
+          "text": "public final Algebra<Session110JordanBridge.Result> jordanBridges;public final Algebra<Session110Graded.Request> gradedInputs;public final Algebra<Session110Graded.Result> graded;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java",
+          "line": 26,
+          "text": "jordanBridges=owner.carrier(\"NativeJordanCliffordS110\",Session110JordanBridge.Result.class,\"Actual bi-Cayley Clifford/Fock and trace-dual opposite carrier\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java",
+          "line": 34,
+          "text": "owner.unary(\"native-jordan-clifford-s110\",polarizations,jordanBridges,true,Session110JordanBridge::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session111CompletionTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session110ContinuationTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Vacuum, determinant and frame choices are retained; no global physical field functor is inferred.",
+      "physical_interpretation_and_limits": "Vacuum, determinant and frame choices are retained; no global physical field functor is inferred.",
+      "limitations_uk": "Вакуумні, детермінантні й реперні вибори збережено; глобальний фізичний функтор не випливає.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement D.1",
+      "supplement_locator": "D.1"
+    },
+    {
+      "id": "J08",
+      "title": "Fibre-pair coefficient criterion",
+      "title_uk": "Коефіцієнтний критерій пари шарів",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For pointwise triple sections, a base pair map (A,B) preserves the product iff A_xv B_xw A_xu=δ_v=w=u A_xv (and the opposite-sign condition), provided the triple is nonzero.",
+      "statement_uk": "Для поточкових потрійних перерізів відображення бази (A,B) зберігає добуток тоді й лише тоді, коли A_xv B_xw A_xu=δ_v=w=u A_xv та виконується умова протилежного знака, за ненульового потрійного добутку.",
+      "hypotheses": "A,B act only on base coefficients, with identity on the fixed nonzero fibre pair.",
+      "hypotheses_uk": "A,B діють лише на коефіцієнти бази, тотожно на фіксованій ненульовій парі шару.",
+      "proof": "Choose three sections supported separately at v,w,u. The triple after mapping has coefficient A_xv B_xw A_xu multiplying their fibre triple. Mapping the original pointwise triple gives zero unless all three vertices coincide, then coefficient A_xv. This proves necessity by choosing a nonzero fibre triple. Expand arbitrary sections to obtain sufficiency. Thus permutation and restriction maps can pass, but unnormalized averaging or a multi-link sum generally cannot.",
+      "proof_uk": "Виберемо три перерізи з носіями у v,w,u. Після відображення коефіцієнт потрійного добутку дорівнює A_xv B_xw A_xu. Відображення початкового поточкового добутку дає нуль, якщо вершини різні, і A_xv при збігу. Ненульовий добуток шару доводить необхідність; розклад довільних перерізів — достатність. Перестановки та звуження можуть пройти, а усереднення чи суми ребер — загалом ні.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "Session69CausalJordanPaths",
+      "source_method": "homomorphismDefects",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session69CausalJordanPaths.java",
+      "source_lines": [
+        24,
+        49
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session69CausalJordanPaths.java#L24-L49",
+      "registered_operation_references": [],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No arbitrary causal propagator or averaging map is a Jordan-pair morphism.",
+      "physical_interpretation_and_limits": "No arbitrary causal propagator or averaging map is a Jordan-pair morphism.",
+      "limitations_uk": "Довільний причинний пропагатор чи усереднення не є автоматично морфізмом пари.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement E.1",
+      "supplement_locator": "E.1"
+    },
+    {
+      "id": "T01",
+      "title": "Associator obstruction to faithful multiplicative embedding",
+      "title_uk": "Перешкода асоціатора для точного мультиплікативного вкладення",
+      "classification": [
+        "GENERAL_PROVED",
+        "OBSTRUCTED"
+      ],
+      "statement": "A nonassociative algebra with a nonzero associator has no injective multiplicative map into an associative algebra.",
+      "statement_uk": "Неасоціативна алгебра з ненульовим асоціатором не має ін’єктивного мультиплікативного відображення в асоціативну.",
+      "hypotheses": "Multiplicative map preserves both products with their parentheses.",
+      "hypotheses_uk": "Відображення зберігає обидва добутки з їхніми дужками.",
+      "proof": "f((ab)c−a(bc))=(f(a)f(b))f(c)−f(a)(f(b)f(c))=0 by associativity of the target. Injectivity would force the associator to vanish, contradiction. Operator representations of associative subalgebras and merely linear embeddings are not excluded.",
+      "proof_uk": "f((ab)c−a(bc))=(f(a)f(b))f(c)−f(a)(f(b)f(c))=0 за асоціативністю цілі. Ін’єктивність занулила б асоціатор, суперечність. Лінійні вкладення та представлення асоціативних підалгебр не виключаються.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "source_class": "TwoTierAssociatorOperatorAlgebra",
+      "source_method": "getAssociatorBasis",
+      "source_file": "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+      "source_lines": [
+        134,
+        159
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java#L134-L159",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 3,
+          "text": "import mathematics.numbers.TwoTierAssociatorOperatorAlgebra;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 6,
+          "text": "public final class TwoTierAssociatorRegistration extends ConcreteAlgebra<TwoTierAssociatorOperatorAlgebra> {"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 9,
+          "text": "super(carrier(\"TwoTierTensorOperators\",TwoTierAssociatorOperatorAlgebra.class,\"Full rational binary/ternary operator equations\",x->true),math.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 11,
+          "text": "unaryFlat(\"associator-preservers\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::solve);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 12,
+          "text": "unaryFlat(\"ordinary-derivations\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::ordinaryDerivations);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 13,
+          "text": "unaryFlat(\"intersection\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::intersectWithDerivations);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 14,
+          "text": "unaryFlat(\"associator-image\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::getAssociatorBasis);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 17,
+          "text": "binary(\"binary-leibniz-witness\",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::firstBinaryLeibnizDefect);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 18,
+          "text": "unary(\"radical-product-recovery-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::radicalProductRecoveryCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 19,
+          "text": "binary(\"radical-binary-defect-recovery\",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::radicalBinaryDefectRecovery);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 20,
+          "text": "unary(\"lie-closed\",algebra(),math.booleans.algebra(),false,TwoTierAssociatorOperatorAlgebra::isLieClosed);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 21,
+          "text": "unary(\"associator-radical-projector\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::associatorRadicalProjector);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 22,
+          "text": "unary(\"associator-splitting-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::associatorSplittingCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 23,
+          "text": "unary(\"binary-structure-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::binaryStructureCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 24,
+          "text": "unary(\"ternary-structure-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::ternaryStructureCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 25,
+          "text": "unary(\"compact-derivation-structure-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactDerivationStructureCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 26,
+          "text": "unaryFlat(\"left-module-endomorphisms\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::leftModuleEndomorphisms);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 27,
+          "text": "unaryFlat(\"right-module-endomorphisms\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::rightModuleEndomorphisms);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 28,
+          "text": "unaryFlat(\"bimodule-endomorphisms\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::bimoduleEndomorphisms);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 29,
+          "text": "unary(\"module-endomorphism-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::moduleEndomorphismCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 30,
+          "text": "unary(\"left-module-lie-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleLieCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 31,
+          "text": "unary(\"left-module-compact-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleCompactCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 32,
+          "text": "unary(\"left-module-compact-lie-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleCompactLieCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 33,
+          "text": "unary(\"derivation-module-action-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::derivationModuleActionCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 34,
+          "text": "unary(\"compact-mixed-action-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactMixedActionCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 35,
+          "text": "unary(\"compact-left-spectral-compatibility\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactLeftSpectralCompatibilityCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 36,
+          "text": "unaryFlat(\"compact-action-matrices\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionMatrices);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 38,
+          "text": "unary(\"compact-action-bicommutant-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionBicommutantCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 39,
+          "text": "unary(\"compact-action-fixed-projector\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionFixedProjector);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 40,
+          "text": "unary(\"full-multiplication-envelope-certificate\",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::fullMultiplicationEnvelopeCertificate);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+          "line": 41,
+          "text": "unaryFlat(\"envelope-supplied-su3\",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::envelopeSu3Candidates);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierMixedModuleSpectralExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierModuleEndomorphismExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierMixedActionNoGoExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierFullEnvelopeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ProbeTask060Test.java",
+        "groupimp/src/test/java/mathematics/numbers/AssociativeClosureExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierRadicalRecoveryExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Scoped to full multiplicative embeddings; not a no-go for every Two-Tier revision.",
+      "physical_interpretation_and_limits": "Scoped to full multiplicative embeddings; not a no-go for every Two-Tier revision.",
+      "limitations_uk": "Стосується повних мультиплікативних вкладень, а не всіх ревізій Two-Tier.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement C.1",
+      "supplement_locator": "C.1"
+    },
+    {
+      "id": "T02",
+      "title": "Cyclic source module and source-label rank",
+      "title_uk": "Циклічний модуль джерела та ранг міток",
+      "classification": [
+        "CONDITIONAL_PROVED",
+        "FINITE_EXACT"
+      ],
+      "statement": "The module generated by the source-label tuple under the full endomorphism action on S+ identifies with Hom(W,S+), W=span{p_v}. Its dimension is 16·dim W.",
+      "statement_uk": "Модуль кортежу міток джерела під повною дією End(S+) ототожнюється з Hom(W,S+), W=span{p_v}; розмірність 16·dim W.",
+      "hypotheses": "The actual 16-state carrier and generated full endomorphism action used by the construction; actual linear source relations.",
+      "hypotheses_uk": "Справжній 16-становий носій, повна породжена ендоморфна дія конструкції та справжні лінійні співвідношення джерела.",
+      "proof": "Evaluation sends F∈Hom(W,S+) to (F(p_v))_v. It is injective because the p_v span W. Every F extends to an endomorphism of S+ after choosing a complement to W, so its tuple lies in the cyclic End(S+) orbit span. Conversely any endomorphism tuple respects every relation among the p_v and hence defines F. Rank r is read from the actual seed matrix, not imposed as a target family count. The theorem needs the full generated endomorphism action; a smaller algebra could yield a smaller orbit.",
+      "proof_uk": "Оцінювання F∈Hom(W,S+) дає (F(p_v))_v й ін’єктивне, бо p_v породжують W. Кожне F продовжується на S+ після вибору доповнення W, отже його кортеж належить циклічній оболонці End(S+). Навпаки, ендоморфний кортеж зберігає всі співвідношення p_v і визначає F. Ранг r обчислюється з матриці насіння. Для меншої алгебри дії орбіта може бути меншою.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session118GeneratedSource",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session118GeneratedSource.java",
+      "source_lines": [
+        76,
+        77
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session118GeneratedSource.java#L76-L77",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession118Operations.java",
+          "line": 4,
+          "text": "import mathematics.jordan.Session118GeneratedSource;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession118Operations.java",
+          "line": 16,
+          "text": "public final Algebra<Session118GeneratedSource.Request> generatedInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession118Operations.java",
+          "line": 17,
+          "text": "public final Algebra<Session118GeneratedSource.Result> generated;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession118Operations.java",
+          "line": 27,
+          "text": "generatedInputs=owner.carrier(\"SourceCyclicFamilyInputS118C1\",Session118GeneratedSource.Request.class,\"Actual source-label section and native irreducible action; no supplied family/rank/physical admission\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession118Operations.java",
+          "line": 28,
+          "text": "generated=owner.carrier(\"SourceCyclicFamilyMapsS118C1\",Session118GeneratedSource.Result.class,\"Actual source-generated module, row-relation quotient, all-sector factor and quadratic coefficient image\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession118Operations.java",
+          "line": 29,
+          "text": "owner.unary(\"source-generated-family-s118-c1\",generatedInputs,generated,true,Session118GeneratedSource::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session120SourceFermionActionTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session120ContinuationTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session121ActionSymmetryTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session119VariationalDescentTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session118GeneratedSourceTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session119SourceDomainTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Not a theorem that physical generations equal r or that r=3.",
+      "physical_interpretation_and_limits": "Not a theorem that physical generations equal r or that r=3.",
+      "limitations_uk": "Не доводить рівності числа фізичних поколінь r або значення r=3.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement E.2",
+      "supplement_locator": "E.2"
+    },
+    {
+      "id": "T03",
+      "title": "Restriction versus compression",
+      "title_uk": "Обмеження проти стискання",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For RI=1, D preserves im I iff (1−IR)DI=0; then the represented restriction is RDI.",
+      "statement_uk": "За RI=1 оператор D зберігає im I тоді й лише тоді, коли (1−IR)DI=0; його представлене обмеження — RDI.",
+      "hypotheses": "Finite linear spaces and an actual inclusion/retraction pair.",
+      "hypotheses_uk": "Скінченні лінійні простори та справжні включення і ретракція.",
+      "proof": "If DI=IE, applying R gives E=RDI and applying 1−IR gives zero. Conversely zero leakage says DI=IRDI=I(RDI). Compression always exists but without this equation is not restriction.",
+      "proof_uk": "Якщо DI=IE, дія R дає E=RDI, а дія 1−IR — нуль. Навпаки, нульовий витік дає DI=IRDI=I(RDI). Стискання існує завжди, але без рівності не є обмеженням.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session119SourceDomain",
+      "source_method": "restrict",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session119SourceDomain.java",
+      "source_lines": [
+        114,
+        139
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session119SourceDomain.java#L114-L139",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession119Operations.java",
+          "line": 3,
+          "text": "import mathematics.jordan.Session119SourceDomain;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession119Operations.java",
+          "line": 13,
+          "text": "public final Algebra<Session119SourceDomain.Result> domains;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession119Operations.java",
+          "line": 21,
+          "text": "domains=owner.carrier(\"GeneratedSourceDomainAlgebraS119\",Session119SourceDomain.Result.class,\"Actual label-derived local multiplier algebra, full operator leakage, restricted moment image/kernel and dual-domain defect; not physical admission or one Higgs\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession119Operations.java",
+          "line": 22,
+          "text": "owner.unary(\"source-generated-domain-algebra-s119\",owner.session115.session116.session117.session118.generated,domains,true,Session119SourceDomain::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session120SourceFermionActionTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session120ContinuationTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session121ActionSymmetryTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session119VariationalDescentTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session119SourceDomainTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Leakage is computed rather than projected away.",
+      "physical_interpretation_and_limits": "Leakage is computed rather than projected away.",
+      "limitations_uk": "Витік обчислюється, а не усувається проєкцією.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement E.3",
+      "supplement_locator": "E.3"
+    },
+    {
+      "id": "T04",
+      "title": "Grassmann Hessian and exact action normalization",
+      "title_uk": "Ґрассманів гессіан і точне нормування дії",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "B_vw=M_v†G_vD_vw, H=α(B−Bᵀ), and ½ψᵀHψ=αψᵀBψ for independent odd generators.",
+      "statement_uk": "B_vw=M_v†G_vD_vw, H=α(B−Bᵀ), ½ψᵀHψ=αψᵀBψ для незалежних непарних генераторів.",
+      "hypotheses": "The exact caller-supplied local J, pairing, frames and full D of the same parent action; characteristic zero.",
+      "hypotheses_uk": "Точні задані J, спарювання, репери та повний D тієї самої батьківської дії; характеристика нуль.",
+      "proof": "Relabel i↔j in Σψ_i B_ji ψ_j and use ψ_jψ_i=−ψ_iψ_j. The diagonal squares vanish, so ψᵀBᵀψ=−ψᵀBψ. Multiplication by α/2 gives the equality. The ordinary transpose belongs to this algebraic antisymmetrization; complex conjugation is already encoded in M†G. A degenerate G does not invalidate this identity. Pullback ψ=Iξ gives H_red=IᵀHI, regardless of D-invariance of im I.",
+      "proof_uk": "Зміна індексів i↔j та ψ_jψ_i=−ψ_iψ_j дає ψᵀBᵀψ=−ψᵀBψ; діагональні квадрати нульові. Множення на α/2 доводить рівність. Звичайне транспонування відповідає антисиметризації; комплексне спряження вже міститься в M†G. Виродженість G не руйнує тотожності. Підстановка ψ=Iξ дає H_red=IᵀHI незалежно від інваріантності im I щодо D.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session120SourceFermionAction",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java",
+      "source_lines": [
+        122,
+        123
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java#L122-L123",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 4,
+          "text": "import mathematics.jordan.Session120SourceFermionAction;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 19,
+          "text": "public final Algebra<Session120SourceFermionAction.Request> actionInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 20,
+          "text": "public final Algebra<Session120SourceFermionAction.Result> actions;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 46,
+          "text": "actionInputs=owner.carrier(\"FullSourceFermionActionInputS120\",Session120SourceFermionAction.Request.class,\"Actual supplied finite nonlocal D, local J/pairing and full coefficient factor; all remain equipped\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 47,
+          "text": "actions=owner.carrier(\"FullSourceFermionActionS120\",Session120SourceFermionAction.Result.class,\"Full odd Hessian, nonlocal D/J leakage and moving-frame profile pullback; not physical source/admission\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 48,
+          "text": "owner.unary(\"full-source-fermion-action-s120\",actionInputs,actions,true,Session120SourceFermionAction::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session120SourceFermionActionTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session120ContinuationTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session121ActionSymmetryTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Not a physical on-shell reduction; local data and α remain supplied.",
+      "physical_interpretation_and_limits": "Not a physical on-shell reduction; local data and α remain supplied.",
+      "limitations_uk": "Не є фізичною редукцією на масову поверхню; локальні дані й α задані.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement F.1",
+      "supplement_locator": "F.1"
+    },
+    {
+      "id": "T05",
+      "title": "Strict versus action-only infinitesimal symmetry",
+      "title_uk": "Строга інфінітезимальна симетрія та симетрія лише дії",
+      "classification": [
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "The strict solution space is a subspace of the full action-only stabilizer; Hessian invariance does not imply separate D,J,G preservation.",
+      "statement_uk": "Строгий простір розв’язків є підпростором стабілізатора лише дії; інваріантність гессіана не означає окремого збереження D,J,G.",
+      "hypotheses": "Same represented affine action, full scalar polynomial and caller field/kinetic data.",
+      "hypotheses_uk": "Та сама представлена афінна дія, повний скалярний поліном і задані поля/кінетика.",
+      "proof": "Differentiate a linear change ψ↦(1+tX)ψ: δH=XᵀH+HX. For each scalar coefficient add the induced scalar mixing term. These, the scalar kinetic and potential coefficient equations define the action-only kernel. Strict preservation appends [D,X]=0, M Xbar−XM=0, X†G+GX=0 and profile conditions, hence gives a subspace. Stabilizers of the full polynomial representation close under commutator because the derivative action is a Lie representation. Nondegeneracy/positivity of any computed invariant trace form is an additional test, not an input replacement.",
+      "proof_uk": "Диференціювання ψ↦(1+tX)ψ дає δH=XᵀH+HX; для скалярних коефіцієнтів додається змішування. Ці рівняння разом із кінетикою та потенціалом визначають ядро лише дії. Строге збереження додає [D,X]=0, M Xbar−XM=0, X†G+GX=0 та профільні умови, отже дає підпростір. Стабілізатор поліноміального представлення замкнений за комутатором, бо похідна дія — представлення Лі. Додатність слідової форми перевіряється окремо.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session121ActionSymmetry",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java",
+      "source_lines": [
+        88,
+        89
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java#L88-L89",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 8,
+          "text": "import mathematics.jordan.Session121ActionSymmetry;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 26,
+          "text": "public final Algebra<Session121ActionSymmetry.Result> actionSymmetries;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 57,
+          "text": "actionSymmetries=owner.carrier(\"SameObjectActionSymmetryS121\",Session121ActionSymmetry.Result.class,\"Maximal computed real local linear isotropy of the SAME finite action with scalar mixing; separate action-only and D/J/pairing/profile kernels, exact brackets/Jacobi/trace form; not physical gauging\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 58,
+          "text": "owner.unary(\"same-object-action-symmetry-s121\",scalarInputs,actionSymmetries,true,Session121ActionSymmetry::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session121ActionSymmetryTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No complete disconnected finite-group or physical gauging conclusion.",
+      "physical_interpretation_and_limits": "No complete disconnected finite-group or physical gauging conclusion.",
+      "limitations_uk": "Повна незв’язна скінченна група й фізичне калібрування не випливають.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement F.2",
+      "supplement_locator": "F.2"
+    },
+    {
+      "id": "T06",
+      "title": "Graded local anomaly tensor",
+      "title_uk": "Градуйований локальний аномальний тензор",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "ℓ(X)=Tr ΓX and A(X,Y,Z)=Tr ΓX{Y,Z} are invariant linear and symmetric cubic tensors when Γ commutes with the represented Lie algebra.",
+      "statement_uk": "ℓ(X)=Tr ΓX та A(X,Y,Z)=Tr ΓX{Y,Z} — інваріантні лінійний і симетричний кубічний тензори, якщо Γ комутує з представленою алгеброю Лі.",
+      "hypotheses": "Γ²=I, complex-linearity and [Γ,X]=0 for every generator; finite represented matrices.",
+      "hypotheses_uk": "Γ²=I, комплексна лінійність і [Γ,X]=0 для всіх генераторів; скінченні матриці.",
+      "proof": "Cyclicity and Γ-commutation give Tr ΓXYZ=Tr ΓYZX=Tr ΓZXY. Adding the reversed term proves full symmetry of A. Summing insertion of [T,·] in each argument equals Tr Γ[T,X{Y,Z}]=0; this is the Ward identity. Likewise ℓ([T,X])=0. These identities justify invariant local diagnostics. Their vanishing is a separate computed property, not a consequence of invariance.",
+      "proof_uk": "Циклічність і комутування Γ дають Tr ΓXYZ=Tr ΓYZX=Tr ΓZXY. Додавання оберненого члена доводить повну симетрію A. Сума вставок [T,·] дорівнює Tr Γ[T,X{Y,Z}]=0 — тотожність Ворда. Так само ℓ([T,X])=0. Занулення тензорів перевіряється окремо й не випливає з інваріантності.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session121GradedAnomalies",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java",
+      "source_lines": [
+        42,
+        43
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java#L42-L43",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 9,
+          "text": "import mathematics.jordan.Session121GradedAnomalies;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 27,
+          "text": "public final Algebra<Session121GradedAnomalies.Request> anomalyInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 28,
+          "text": "public final Algebra<Session121GradedAnomalies.Result> gradedAnomalies;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 59,
+          "text": "anomalyInputs=owner.carrier(\"SameObjectGradedAnomalyInputS121\",Session121GradedAnomalies.Request.class,\"Actual derived representation and supplied full commuting involution; not derived physical chirality\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 60,
+          "text": "gradedAnomalies=owner.carrier(\"SameObjectGradedAnomalyS121\",Session121GradedAnomalies.Result.class,\"Computed linear/cubic local complex-Weyl trace tensors and Ward identities, conditional grading; no global anomaly claim\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 61,
+          "text": "owner.unary(\"same-object-graded-anomalies-s121\",anomalyInputs,gradedAnomalies,true,Session121GradedAnomalies::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session121ActionSymmetryTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No integrated/global anomaly cancellation follows.",
+      "physical_interpretation_and_limits": "No integrated/global anomaly cancellation follows.",
+      "limitations_uk": "Глобальне або інтегроване скасування аномалій не випливає.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement F.3",
+      "supplement_locator": "F.3"
+    },
+    {
+      "id": "T07",
+      "title": "Local hypercharge trace control",
+      "title_uk": "Локальний контроль слідів гіперзаряду",
+      "classification": [
+        "FINITE_EXACT"
+      ],
+      "statement": "For dimensions (6,3,3,2,1,1) and integer 6Y=(1,−4,2,−3,6,0), Tr Y=Tr Y³=0.",
+      "statement_uk": "Для розмірностей (6,3,3,2,1,1) і цілих 6Y=(1,−4,2,−3,6,0) маємо Tr Y=Tr Y³=0.",
+      "hypotheses": "The selected represented local module and its orientation convention; not all unmarked sources.",
+      "hypotheses_uk": "Вибраний представлений локальний модуль та конвенція орієнтації; не всі непозначені джерела.",
+      "proof": "For 6Y the linear sum is 6−12+6−6+6=0; the cubic sum is 6−192+24−54+216=0. Dividing by 6 or 216 gives the displayed traces. Mixed nonabelian tensors require the actual nonabelian matrices. The numerical table does not independently prove that source fields possess these charges.",
+      "proof_uk": "Для 6Y лінійна сума 6−12+6−6+6=0, кубічна 6−192+24−54+216=0. Ділення на 6 або 216 дає потрібні сліди. Змішані неабелеві тензори потребують справжніх матриць генераторів. Таблиця чисел не доводить цих зарядів для фізичних полів джерела.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "BiCayleyStandardModelChain",
+      "source_method": "get",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/BiCayleyStandardModelChain.java",
+      "source_lines": [
+        34,
+        59
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/BiCayleyStandardModelChain.java#L34-L59",
+      "registered_operation_references": [],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session88CriticalDerivationTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Physical interpretation and global charge lattice remain separate.",
+      "physical_interpretation_and_limits": "Physical interpretation and global charge lattice remain separate.",
+      "limitations_uk": "Фізичне тлумачення та глобальна ґратка зарядів окремі.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement F.4",
+      "supplement_locator": "F.4"
+    },
+    {
+      "id": "T08",
+      "title": "Ordinary-kinetic covariance is equipped",
+      "title_uk": "Коваріантність звичайної кінетики залежить від оснащення",
+      "classification": [
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "The pointwise first-jet kinetic construction transforms covariantly with its supplied gauge/spin connection and frame.",
+      "statement_uk": "Поточкова кінетика перших струменів коваріантна за одночасного перенесення заданих калібрувальної/спінової зв’язностей і репера.",
+      "hypotheses": "Actual local field, Clifford matrices, J, connection and derivative slots; no global domain is asserted.",
+      "hypotheses_uk": "Справжні локальне поле, матриці Кліффорда, J, зв’язність і слоти похідних; глобальна область не заявляється.",
+      "proof": "This is a reconstruction of the source contract and its finite identities, not an independent existence proof for the connection. Matrix conjugation of the operator together with congruence of the pairing preserves the represented bilinear. Omitting derivatives of a moving frame would invalidate the covariant derivative law; the source first-jet machinery retains these data. Full global functional-analytic claims are outside this record.",
+      "proof_uk": "Це реконструкція контракту й скінченних тотожностей, а не незалежне доведення існування зв’язності. Спряження оператора разом із конгруенцією спарювання зберігає білінійну форму. Пропуск похідних рухомого репера порушив би закон коваріантної похідної; механізм перших струменів ці дані зберігає. Глобальна функціонально-аналітична теорема тут не заявляється.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session117OrdinaryKinetics",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session117OrdinaryKinetics.java",
+      "source_lines": [
+        58,
+        59
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session117OrdinaryKinetics.java#L58-L59",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession117Operations.java",
+          "line": 12,
+          "text": "public final Algebra<Session117OrdinaryKinetics.Request> kineticInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession117Operations.java",
+          "line": 13,
+          "text": "public final Algebra<Session117OrdinaryKinetics.Result> kinetics;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession117Operations.java",
+          "line": 19,
+          "text": "kineticInputs=owner.carrier(\"OrdinaryKineticInputS117\",Session117OrdinaryKinetics.Request.class,\"Actual SAME-family source Clifford first jets and original equipped metric\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession117Operations.java",
+          "line": 20,
+          "text": "kinetics=owner.carrier(\"OrdinaryKineticMapsS117\",Session117OrdinaryKinetics.Result.class,\"Original-metric ordinary kinetic pairing and finite inhomogeneous gauge transitions, no source field selection\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession117Operations.java",
+          "line": 25,
+          "text": "owner.unary(\"ordinary-equipped-kinetics-s117\",kineticInputs,kinetics,true,Session117OrdinaryKinetics::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session117SourceSelectionTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Supplied connection and local jet data are not source-derived physics.",
+      "physical_interpretation_and_limits": "Supplied connection and local jet data are not source-derived physics.",
+      "limitations_uk": "Задані зв’язність і локальні струмені не є виведеною фізикою джерела.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement D.2",
+      "supplement_locator": "D.2"
+    },
+    {
+      "id": "T09",
+      "title": "Native isotropy kernel definitions",
+      "title_uk": "Означення ядер власної ізотропії",
+      "classification": [
+        "FINITE_EXACT"
+      ],
+      "statement": "Point, ray and span stabilizers are full rational kernels in the 45-dimensional native D5 generator coordinates.",
+      "statement_uk": "Стабілізатори точок, променів та оболонки — повні раціональні ядра в 45-вимірних координатах власних генераторів D5.",
+      "hypotheses": "Actual pure source spinors and compact real represented D5; no ambient iI adjoined.",
+      "hypotheses_uk": "Справжні чисті спінори джерела та компактне дійсне представлене D5; зовнішнє iI не додається.",
+      "proof": "The point conditions are the real and imaginary coefficients of Xp_v=0. A ray condition eliminates its scalar using projection or proportionality equations. A span condition projects XW to the quotient S+/W. All are linear in the 45 generator coefficients, so exact rational kernel solving gives their complete finite solution spaces. Lie closure follows because annihilating points, preserving rays or preserving W is closed under brackets.",
+      "proof_uk": "Точкові умови — дійсні й уявні коефіцієнти Xp_v=0. Променева умова усуває скаляр через проєкцію чи пропорційність. Для оболонки проєктують XW у S+/W. Усі рівняння лінійні за 45 коефіцієнтами; точне раціональне ядро дає повний скінченний простір розв’язків. Замкненість за дужками випливає зі збереження точок, променів або W.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122NativeIsotropy",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java",
+      "source_lines": [
+        51,
+        76
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java#L51-L76",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 12,
+          "text": "import mathematics.jordan.Session122NativeIsotropy;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 37,
+          "text": "public final Algebra<Session122NativeIsotropy.Result> nativeIsotropies;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 38,
+          "text": "public final Algebra<Session122NativeIsotropy.ArrowRequest> nativeIsotropyArrowInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 39,
+          "text": "public final Algebra<Session122NativeIsotropy.Arrow> nativeIsotropyArrows;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 40,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeRequest> nativeEdgeInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 41,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeComparison> nativeEdges;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 77,
+          "text": "nativeIsotropies=owner.carrier(\"NativeConfigurationIsotropyS122C2\",Session122NativeIsotropy.Result.class,\"Actual native pure-spinor configuration ray/vector/span stabilizers, phase characters and distinct induced Hom action; not physical gauge selection\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 78,
+          "text": "owner.unary(\"native-source-isotropy-s122-c2\",owner.session115.session116.session117.session118.generated,nativeIsotropies,true,Session122NativeIsotropy::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 79,
+          "text": "nativeIsotropyArrowInputs=owner.carrier(\"NativeIsotropyArrowInputS122C2\",Session122NativeIsotropy.ArrowRequest.class,\"Identical actual S118 source-arrow endpoints and native isotropy results\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 80,
+          "text": "nativeIsotropyArrows=owner.carrier(\"NativeIsotropyArrowS122C2\",Session122NativeIsotropy.Arrow.class,\"Actual isotropy inclusion, phase-character square and induced Hom module restriction\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 81,
+          "text": "owner.unary(\"native-isotropy-restriction-s122-c2\",nativeIsotropyArrowInputs,nativeIsotropyArrows,true,Session122NativeIsotropy::restrict);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 82,
+          "text": "nativeEdgeInputs=owner.carrier(\"NativeEdgeIsotropyInputS122C2\",Session122NativeIsotropy.EdgeRequest.class,\"Existing actual A1 edge address, not selected charges or a gauge algebra\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 83,
+          "text": "nativeEdges=owner.carrier(\"NativeEdgeIsotropyComparisonS122C2\",Session122NativeIsotropy.EdgeComparison.class,\"Raw native rays versus orthogonalized and existing Peirce-trace marked pair; actual common embedding and failure defects\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 84,
+          "text": "owner.unary(\"native-edge-isotropy-s122-c2\",nativeEdgeInputs,nativeEdges,true,Session122NativeIsotropy::compare);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Not a physical gauge selection. Independently reconstructed in C2.",
+      "physical_interpretation_and_limits": "Not a physical gauge selection. Independently reconstructed in C2.",
+      "limitations_uk": "Не є вибором фізичної калібрувальної групи; незалежно відтворено в C2.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.8",
+      "supplement_locator": "G.8"
+    },
+    {
+      "id": "T10",
+      "title": "Native phase characters and Gram constraint",
+      "title_uk": "Власні фазові характери й обмеження Грама",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For skew-Hermitian X preserving each source ray, Xp_v=iλ_v p_v with real λ_v; nonorthogonal labels have equal λ_v. The character kernel is the point stabilizer.",
+      "statement_uk": "Для косоермітового X, що зберігає промені, Xp_v=iλ_v p_v з дійсними λ_v; неортогональні мітки мають однакові λ_v. Ядро характерів — точковий стабілізатор.",
+      "hypotheses": "Nonzero spinors, positive Hermitian carrier and compact skew-Hermitian native action.",
+      "hypotheses_uk": "Ненульові спінори, додатний ермітів носій і компактна косоермітова власна дія.",
+      "proof": "Skew-Hermiticity forces each eigenvalue on a preserved line to be imaginary. Differentiating ⟨p_v,p_w⟩ under X gives i(λ_w−λ_v)⟨p_v,p_w⟩=0. Hence λ is constant on connected components of the graph of nonzero Gram entries. Ray characters vanish exactly when all Xp_v vanish. Since commutators act trivially on a one-dimensional representation, λ([X,Y])=0. The number of independent characters is bounded by the number of Gram components, not graph-edge components.",
+      "proof_uk": "Косоермітовість змушує власне значення на прямій бути уявним. Диференціювання ⟨p_v,p_w⟩ дає i(λ_w−λ_v)⟨p_v,p_w⟩=0. Отже λ сталий на компонентах графа ненульових елементів Грама. Усі характери нульові саме за Xp_v=0. Комутатор діє тривіально на одновимірному представленні, тому λ([X,Y])=0. Межа рангу визначається графом Грама, не ребрами джерела.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122NativeIsotropy",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java",
+      "source_lines": [
+        51,
+        76
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java#L51-L76",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 12,
+          "text": "import mathematics.jordan.Session122NativeIsotropy;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 37,
+          "text": "public final Algebra<Session122NativeIsotropy.Result> nativeIsotropies;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 38,
+          "text": "public final Algebra<Session122NativeIsotropy.ArrowRequest> nativeIsotropyArrowInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 39,
+          "text": "public final Algebra<Session122NativeIsotropy.Arrow> nativeIsotropyArrows;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 40,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeRequest> nativeEdgeInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 41,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeComparison> nativeEdges;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 77,
+          "text": "nativeIsotropies=owner.carrier(\"NativeConfigurationIsotropyS122C2\",Session122NativeIsotropy.Result.class,\"Actual native pure-spinor configuration ray/vector/span stabilizers, phase characters and distinct induced Hom action; not physical gauge selection\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 78,
+          "text": "owner.unary(\"native-source-isotropy-s122-c2\",owner.session115.session116.session117.session118.generated,nativeIsotropies,true,Session122NativeIsotropy::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 79,
+          "text": "nativeIsotropyArrowInputs=owner.carrier(\"NativeIsotropyArrowInputS122C2\",Session122NativeIsotropy.ArrowRequest.class,\"Identical actual S118 source-arrow endpoints and native isotropy results\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 80,
+          "text": "nativeIsotropyArrows=owner.carrier(\"NativeIsotropyArrowS122C2\",Session122NativeIsotropy.Arrow.class,\"Actual isotropy inclusion, phase-character square and induced Hom module restriction\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 81,
+          "text": "owner.unary(\"native-isotropy-restriction-s122-c2\",nativeIsotropyArrowInputs,nativeIsotropyArrows,true,Session122NativeIsotropy::restrict);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 82,
+          "text": "nativeEdgeInputs=owner.carrier(\"NativeEdgeIsotropyInputS122C2\",Session122NativeIsotropy.EdgeRequest.class,\"Existing actual A1 edge address, not selected charges or a gauge algebra\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 83,
+          "text": "nativeEdges=owner.carrier(\"NativeEdgeIsotropyComparisonS122C2\",Session122NativeIsotropy.EdgeComparison.class,\"Raw native rays versus orthogonalized and existing Peirce-trace marked pair; actual common embedding and failure defects\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 84,
+          "text": "owner.unary(\"native-edge-isotropy-s122-c2\",nativeEdgeInputs,nativeEdges,true,Session122NativeIsotropy::compare);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Phase rank is not family count or physical hypercharge by itself.",
+      "physical_interpretation_and_limits": "Phase rank is not family count or physical hypercharge by itself.",
+      "limitations_uk": "Фазовий ранг сам собою не є числом сімей або фізичним гіперзарядом.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.9",
+      "supplement_locator": "G.9"
+    },
+    {
+      "id": "T11",
+      "title": "Hom action and trace",
+      "title_uk": "Дія на Hom та її слід",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "On Hom(W,S+), L_X(C)=XC−CX_W and Tr L_X=r Tr_S X−16 Tr_W X_W=−16 Tr_W X_W for native traceless D5.",
+      "statement_uk": "На Hom(W,S+) маємо L_X(C)=XC−CX_W і Tr L_X=r Tr_S X−16 Tr_W X_W=−16 Tr_W X_W для власної безслідової D5.",
+      "hypotheses": "W invariant under X; dim S+=16, dim W=r; natural source-and-target action, not left-only action.",
+      "hypotheses_uk": "W інваріантний щодо X; dim S+=16, dim W=r; природна дія на джерелі й цілі, не лише ліва.",
+      "proof": "Differentiate the natural action C↦g C (g|W)⁻¹. In a matrix-unit basis, left multiplication has trace r Tr_S X and right multiplication has trace 16 Tr_W X_W. Subtract. The tensor-product description S+⊗W* also proves the Lie representation identity. Equality of carrier dimensions with the older left-only representation does not remove the second term.",
+      "proof_uk": "Диференціюємо C↦g C (g|W)⁻¹. У базисі матричних одиниць слід лівого множення дорівнює r Tr_S X, правого — 16 Tr_W X_W. Різниця дає формулу. Опис S+⊗W* також доводить тотожність представлення Лі. Однакова розмірність зі старою лише лівою дією не усуває другого члена.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122NativeIsotropy",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java",
+      "source_lines": [
+        51,
+        76
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java#L51-L76",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 12,
+          "text": "import mathematics.jordan.Session122NativeIsotropy;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 37,
+          "text": "public final Algebra<Session122NativeIsotropy.Result> nativeIsotropies;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 38,
+          "text": "public final Algebra<Session122NativeIsotropy.ArrowRequest> nativeIsotropyArrowInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 39,
+          "text": "public final Algebra<Session122NativeIsotropy.Arrow> nativeIsotropyArrows;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 40,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeRequest> nativeEdgeInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 41,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeComparison> nativeEdges;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 77,
+          "text": "nativeIsotropies=owner.carrier(\"NativeConfigurationIsotropyS122C2\",Session122NativeIsotropy.Result.class,\"Actual native pure-spinor configuration ray/vector/span stabilizers, phase characters and distinct induced Hom action; not physical gauge selection\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 78,
+          "text": "owner.unary(\"native-source-isotropy-s122-c2\",owner.session115.session116.session117.session118.generated,nativeIsotropies,true,Session122NativeIsotropy::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 79,
+          "text": "nativeIsotropyArrowInputs=owner.carrier(\"NativeIsotropyArrowInputS122C2\",Session122NativeIsotropy.ArrowRequest.class,\"Identical actual S118 source-arrow endpoints and native isotropy results\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 80,
+          "text": "nativeIsotropyArrows=owner.carrier(\"NativeIsotropyArrowS122C2\",Session122NativeIsotropy.Arrow.class,\"Actual isotropy inclusion, phase-character square and induced Hom module restriction\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 81,
+          "text": "owner.unary(\"native-isotropy-restriction-s122-c2\",nativeIsotropyArrowInputs,nativeIsotropyArrows,true,Session122NativeIsotropy::restrict);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 82,
+          "text": "nativeEdgeInputs=owner.carrier(\"NativeEdgeIsotropyInputS122C2\",Session122NativeIsotropy.EdgeRequest.class,\"Existing actual A1 edge address, not selected charges or a gauge algebra\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 83,
+          "text": "nativeEdges=owner.carrier(\"NativeEdgeIsotropyComparisonS122C2\",Session122NativeIsotropy.EdgeComparison.class,\"Raw native rays versus orthogonalized and existing Peirce-trace marked pair; actual common embedding and failure defects\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 84,
+          "text": "owner.unary(\"native-edge-isotropy-s122-c2\",nativeEdgeInputs,nativeEdges,true,Session122NativeIsotropy::compare);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No physical family or gauge identification follows.",
+      "physical_interpretation_and_limits": "No physical family or gauge identification follows.",
+      "limitations_uk": "Фізична сімейна чи калібрувальна інтерпретація не випливає.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.10",
+      "supplement_locator": "G.10"
+    },
+    {
+      "id": "T12",
+      "title": "Scale-invariant central moment obstruction",
+      "title_uk": "Перешкода масштабно-інваріантного центрального моменту",
+      "classification": [
+        "GENERAL_PROVED",
+        "FINITE_EXACT"
+      ],
+      "statement": "For a represented one-dimensional centre with Tr Z²≠0, μ=Tr Z⁴/(Tr Z²)² is invariant under conjugacy and nonzero central rescaling. CX-LINE4 raw and marked values 7/48 and 19/120 obstruct representation equivalence.",
+      "statement_uk": "Для одновимірного представленого центра з Tr Z²≠0 величина μ=Tr Z⁴/(Tr Z²)² інваріантна щодо спряження й ненульового масштабування. Значення 7/48 та 19/120 для початкового й позначеного CX-LINE4 виключають еквівалентність представлень.",
+      "hypotheses": "Compared finite represented algebras have one-dimensional centres; an equivalence must map centre to centre.",
+      "hypotheses_uk": "Порівнювані скінченні представлені алгебри мають одновимірні центри; еквівалентність переносить центр у центр.",
+      "proof": "Trace of powers is invariant under similarity. Replacing Z by cZ multiplies numerator and denominator by c⁴, leaving μ unchanged. Any Lie-algebra isomorphism underlying a representation equivalence sends a nonzero generator of a one-dimensional centre to cZ′. Unequal moments therefore contradict equivalence. The rational values themselves are exact finite replay data, not inferred from the equal dimensions 12 and 12.",
+      "proof_uk": "Сліди степенів інваріантні щодо подібності. Заміна Z на cZ множить чисельник і знаменник на c⁴. Ізоморфізм, що лежить в основі еквівалентності представлень, переносить ненульовий генератор одновимірного центра в cZ′. Нерівні моменти суперечать еквівалентності. Раціональні значення — точні дані відтворення, а не наслідок однакових розмірностей 12 і 12.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122NativeIsotropy",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java",
+      "source_lines": [
+        51,
+        76
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java#L51-L76",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 12,
+          "text": "import mathematics.jordan.Session122NativeIsotropy;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 37,
+          "text": "public final Algebra<Session122NativeIsotropy.Result> nativeIsotropies;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 38,
+          "text": "public final Algebra<Session122NativeIsotropy.ArrowRequest> nativeIsotropyArrowInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 39,
+          "text": "public final Algebra<Session122NativeIsotropy.Arrow> nativeIsotropyArrows;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 40,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeRequest> nativeEdgeInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 41,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeComparison> nativeEdges;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 77,
+          "text": "nativeIsotropies=owner.carrier(\"NativeConfigurationIsotropyS122C2\",Session122NativeIsotropy.Result.class,\"Actual native pure-spinor configuration ray/vector/span stabilizers, phase characters and distinct induced Hom action; not physical gauge selection\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 78,
+          "text": "owner.unary(\"native-source-isotropy-s122-c2\",owner.session115.session116.session117.session118.generated,nativeIsotropies,true,Session122NativeIsotropy::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 79,
+          "text": "nativeIsotropyArrowInputs=owner.carrier(\"NativeIsotropyArrowInputS122C2\",Session122NativeIsotropy.ArrowRequest.class,\"Identical actual S118 source-arrow endpoints and native isotropy results\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 80,
+          "text": "nativeIsotropyArrows=owner.carrier(\"NativeIsotropyArrowS122C2\",Session122NativeIsotropy.Arrow.class,\"Actual isotropy inclusion, phase-character square and induced Hom module restriction\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 81,
+          "text": "owner.unary(\"native-isotropy-restriction-s122-c2\",nativeIsotropyArrowInputs,nativeIsotropyArrows,true,Session122NativeIsotropy::restrict);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 82,
+          "text": "nativeEdgeInputs=owner.carrier(\"NativeEdgeIsotropyInputS122C2\",Session122NativeIsotropy.EdgeRequest.class,\"Existing actual A1 edge address, not selected charges or a gauge algebra\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 83,
+          "text": "nativeEdges=owner.carrier(\"NativeEdgeIsotropyComparisonS122C2\",Session122NativeIsotropy.EdgeComparison.class,\"Raw native rays versus orthogonalized and existing Peirce-trace marked pair; actual common embedding and failure defects\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 84,
+          "text": "owner.unary(\"native-edge-isotropy-s122-c2\",nativeEdgeInputs,nativeEdges,true,Session122NativeIsotropy::compare);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "The obstruction concerns these representations, not every revised source model.",
+      "physical_interpretation_and_limits": "The obstruction concerns these representations, not every revised source model.",
+      "limitations_uk": "Перешкода стосується цих представлень, а не всіх ревізій джерела.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.11",
+      "supplement_locator": "G.11"
+    },
+    {
+      "id": "T13",
+      "title": "Unique weighted spectral sign certificate",
+      "title_uk": "Єдиний зважений спектральний знак за сертифікатом",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "If G>0, H#=H, ε²=I, ε#=ε, [H,ε]=0 and GHε>0, then H is invertible and ε is its unique spectral sign.",
+      "statement_uk": "Якщо G>0, H#=H, ε²=I, ε#=ε, [H,ε]=0 та GHε>0, то H оборотний, а ε — його єдиний спектральний знак.",
+      "hypotheses": "# denotes G-adjoint; finite matrices; ε=p(H) is a rational certificate when available.",
+      "hypotheses_uk": "# означає G-спряження; скінченні матриці; ε=p(H) — раціональний сертифікат за наявності.",
+      "proof": "Conjugate by G½ to turn H and ε into commuting Hermitian matrices. Simultaneously diagonalize: h_j∈R, e_j∈{−1,1}. Positive GHε is equivalent by congruence to h_j e_j>0. Thus h_j≠0 and e_j=sign(h_j). This determines ε uniquely even on repeated eigenspaces. Polynomial commutation is automatic but is still verified in the implementation. Failure of a chosen rational p does not contradict existence of the spectral sign over R or C.",
+      "proof_uk": "Спряження через G½ перетворює H та ε на комутуючі ермітові матриці. При одночасній діагоналізації h_j дійсні, e_j∈{−1,1}. Додатність GHε через конгруенцію означає h_j e_j>0. Тому h_j≠0 та e_j=sign(h_j), що однозначно визначає ε навіть на кратних підпросторах. Невдача вибраного раціонального p не заперечує спектрального знака над R чи C.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122OverlapSource",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java",
+      "source_lines": [
+        82,
+        97
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java#L82-L97",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 10,
+          "text": "import mathematics.jordan.Session122OverlapSource;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 29,
+          "text": "public final Algebra<Session122OverlapSource.Request> overlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 30,
+          "text": "public final Algebra<Session122OverlapSource.Result> overlaps;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 31,
+          "text": "public final Algebra<Session122OverlapSource.TransportRequest> overlapTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 32,
+          "text": "public final Algebra<Session122OverlapSource.AnomalyRequest> overlapAnomalyInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 62,
+          "text": "overlapInputs=owner.carrier(\"CertifiedSourceOverlapInputS122\",Session122OverlapSource.Request.class,\"Actual full source Wilson blocks, grading and checked rational sign certificate; no physical adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 63,
+          "text": "overlaps=owner.carrier(\"CertifiedSourceOverlapS122\",Session122OverlapSource.Result.class,\"Full equipped overlap, derived finite grading/index and same-object odd action; not physical families or SM\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 64,
+          "text": "owner.unary(\"certified-source-overlap-s122\",overlapInputs,overlaps,true,Session122OverlapSource::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 66,
+          "text": "overlapTransports=owner.carrier(\"CertifiedOverlapFrameInputS122\",Session122OverlapSource.TransportRequest.class,\"Actual previous overlap and invertible block-local coordinates; not a universal physical transporter\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 67,
+          "text": "owner.unary(\"certified-overlap-frame-s122\",overlapTransports,overlaps,true,Session122OverlapSource::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 68,
+          "text": "overlapAnomalyInputs=owner.carrier(\"CertifiedOverlapAnomalyInputS122\",Session122OverlapSource.AnomalyRequest.class,\"Same actual overlap action and computed S121 symmetry; derived finite grading must commute\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 69,
+          "text": "owner.unary(\"certified-overlap-anomaly-input-s122\",overlapAnomalyInputs,anomalyInputs,true,Session122OverlapSource::anomalyInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Strict positivity is essential; indefinite/degenerate G from S120 is insufficient.",
+      "physical_interpretation_and_limits": "Strict positivity is essential; indefinite/degenerate G from S120 is insufficient.",
+      "limitations_uk": "Строга додатність суттєва; виродженої або невизначеної G з S120 недостатньо.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.1",
+      "supplement_locator": "G.1"
+    },
+    {
+      "id": "T14",
+      "title": "Ginsparg–Wilson and modified grading identities",
+      "title_uk": "Тотожності Ґінспарґа–Вільсона та зміненого градуювання",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "D=(I+γε)/a, γ²=ε²=I, γ#=γ, ε#=ε imply γD+Dγ=aDγD, D#=γDγ, γhat=−ε, γhat²=I and Dγhat=−γD.",
+      "statement_uk": "D=(I+γε)/a, γ²=ε²=I, γ#=γ, ε#=ε дають γD+Dγ=aDγD, D#=γDγ, γhat=−ε, γhat²=I та Dγhat=−γD.",
+      "hypotheses": "Finite carrier with G>0, real a>0; no assumption [γ,ε]=0.",
+      "hypotheses_uk": "Скінченний носій із G>0, дійсне a>0; [γ,ε]=0 не припускається.",
+      "proof": "Expand a²DγD=(I+γε)γ(I+γε)=2γ+ε+γεγ. This is a(γD+Dγ). Taking weighted adjoints gives D#=(I+εγ)/a=γDγ. Also γ(I−aD)=−ε and D(−ε)=−(ε+γ)/a=−γD. Only involution squares were used. Thus ordinary anticommutation is not valid in general.",
+      "proof_uk": "Розкриття дає a²DγD=(I+γε)γ(I+γε)=2γ+ε+γεγ=a(γD+Dγ). Зважене спряження дає D#=(I+εγ)/a=γDγ. Також γ(I−aD)=−ε й D(−ε)=−(ε+γ)/a=−γD. Використано лише квадрати інволюцій. Звичайне антикомутування загалом не виконується.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122OverlapSource",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java",
+      "source_lines": [
+        82,
+        97
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java#L82-L97",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 10,
+          "text": "import mathematics.jordan.Session122OverlapSource;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 29,
+          "text": "public final Algebra<Session122OverlapSource.Request> overlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 30,
+          "text": "public final Algebra<Session122OverlapSource.Result> overlaps;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 31,
+          "text": "public final Algebra<Session122OverlapSource.TransportRequest> overlapTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 32,
+          "text": "public final Algebra<Session122OverlapSource.AnomalyRequest> overlapAnomalyInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 62,
+          "text": "overlapInputs=owner.carrier(\"CertifiedSourceOverlapInputS122\",Session122OverlapSource.Request.class,\"Actual full source Wilson blocks, grading and checked rational sign certificate; no physical adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 63,
+          "text": "overlaps=owner.carrier(\"CertifiedSourceOverlapS122\",Session122OverlapSource.Result.class,\"Full equipped overlap, derived finite grading/index and same-object odd action; not physical families or SM\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 64,
+          "text": "owner.unary(\"certified-source-overlap-s122\",overlapInputs,overlaps,true,Session122OverlapSource::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 66,
+          "text": "overlapTransports=owner.carrier(\"CertifiedOverlapFrameInputS122\",Session122OverlapSource.TransportRequest.class,\"Actual previous overlap and invertible block-local coordinates; not a universal physical transporter\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 67,
+          "text": "owner.unary(\"certified-overlap-frame-s122\",overlapTransports,overlaps,true,Session122OverlapSource::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 68,
+          "text": "overlapAnomalyInputs=owner.carrier(\"CertifiedOverlapAnomalyInputS122\",Session122OverlapSource.AnomalyRequest.class,\"Same actual overlap action and computed S121 symmetry; derived finite grading must commute\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 69,
+          "text": "owner.unary(\"certified-overlap-anomaly-input-s122\",overlapAnomalyInputs,anomalyInputs,true,Session122OverlapSource::anomalyInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Domain and codomain gradings differ; no continuum chirality theorem.",
+      "physical_interpretation_and_limits": "Domain and codomain gradings differ; no continuum chirality theorem.",
+      "limitations_uk": "Градуювання області й цілі різні; теорема про неперервну кіральність не випливає.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.2",
+      "supplement_locator": "G.2"
+    },
+    {
+      "id": "T15",
+      "title": "Normality and finite index",
+      "title_uk": "Нормальність і скінченний індекс",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "D is G-normal and index=(Trγ−Trε)/2=Tr γ(I−aD/2)=Tr(γ|ker D).",
+      "statement_uk": "D є G-нормальним, index=(Trγ−Trε)/2=Tr γ(I−aD/2)=Tr(γ|ker D).",
+      "hypotheses": "The finite positive-metric hypotheses and identities of T14.",
+      "hypotheses_uk": "Скінченновимірні гіпотези додатної метрики й тотожності T14.",
+      "proof": "V=γε is G-unitary, V#=εγ=V⁻¹, so D=(I+V)/a is normal. The middle trace equals ½Tr(γ−ε) directly. Work in a G-orthonormal basis. γVγ=V† pairs every nonreal eigenvalue z of V with zbar, and γ has zero diagonal trace between the distinct paired eigenspaces. On V=+1, I−aD/2=0. On V=−1, D=0 and the trace contribution is γ. These exhaust the unitary spectrum, proving the kernel formula and integrality as a difference of ±1 chiral kernel dimensions.",
+      "proof_uk": "V=γε є G-унітарним, V#=εγ=V⁻¹, тому D=(I+V)/a нормальний. Середній слід безпосередньо дорівнює ½Tr(γ−ε). В ортонормованому за G базисі γVγ=V† спарює кожне недійсне власне значення z з zbar; γ не має діагонального слідового внеску між різними спареними просторами. На V=+1 множник I−aD/2 нульовий. На V=−1 маємо D=0 і внесок γ. Це вичерпує унітарний спектр і доводить цілочисельність як різницю кіральних розмірностей ядра.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122OverlapSource",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java",
+      "source_lines": [
+        82,
+        97
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java#L82-L97",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 10,
+          "text": "import mathematics.jordan.Session122OverlapSource;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 29,
+          "text": "public final Algebra<Session122OverlapSource.Request> overlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 30,
+          "text": "public final Algebra<Session122OverlapSource.Result> overlaps;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 31,
+          "text": "public final Algebra<Session122OverlapSource.TransportRequest> overlapTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 32,
+          "text": "public final Algebra<Session122OverlapSource.AnomalyRequest> overlapAnomalyInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 62,
+          "text": "overlapInputs=owner.carrier(\"CertifiedSourceOverlapInputS122\",Session122OverlapSource.Request.class,\"Actual full source Wilson blocks, grading and checked rational sign certificate; no physical adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 63,
+          "text": "overlaps=owner.carrier(\"CertifiedSourceOverlapS122\",Session122OverlapSource.Result.class,\"Full equipped overlap, derived finite grading/index and same-object odd action; not physical families or SM\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 64,
+          "text": "owner.unary(\"certified-source-overlap-s122\",overlapInputs,overlaps,true,Session122OverlapSource::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 66,
+          "text": "overlapTransports=owner.carrier(\"CertifiedOverlapFrameInputS122\",Session122OverlapSource.TransportRequest.class,\"Actual previous overlap and invertible block-local coordinates; not a universal physical transporter\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 67,
+          "text": "owner.unary(\"certified-overlap-frame-s122\",overlapTransports,overlaps,true,Session122OverlapSource::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 68,
+          "text": "overlapAnomalyInputs=owner.carrier(\"CertifiedOverlapAnomalyInputS122\",Session122OverlapSource.AnomalyRequest.class,\"Same actual overlap action and computed S121 symmetry; derived finite grading must commute\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 69,
+          "text": "owner.unary(\"certified-overlap-anomaly-input-s122\",overlapAnomalyInputs,anomalyInputs,true,Session122OverlapSource::anomalyInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Index is not number of physical generations; full off-shell fields remain.",
+      "physical_interpretation_and_limits": "Index is not number of physical generations; full off-shell fields remain.",
+      "limitations_uk": "Індекс не є числом фізичних поколінь; повний позамасовий простір збережено.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.3",
+      "supplement_locator": "G.3"
+    },
+    {
+      "id": "T16",
+      "title": "Weighted graph Laplacian positivity",
+      "title_uk": "Додатність зваженого графового лапласіана",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For actual links U:t→s and W_e=w_eG_s>0, L=G⁻¹B†WB has L#=L and ker L=ker B.",
+      "statement_uk": "Для справжніх зв’язків U:t→s і W_e=w_eG_s>0 оператор L=G⁻¹B†WB задовольняє L#=L та ker L=ker B.",
+      "hypotheses": "G_v>0; w_e>0; (Bψ)_e=ψ_s−U_eψ_t; finite graph.",
+      "hypotheses_uk": "G_v>0, w_e>0; (Bψ)_e=ψ_s−U_eψ_t; скінченний граф.",
+      "proof": "GL=B†WB is Hermitian, proving weighted self-adjointness. The quadratic form is ψ†GLψ=(Bψ)†W(Bψ)≥0. It vanishes exactly for Bψ=0 by strict positivity of W. If Lψ=0 it vanishes; if Bψ=0 then Lψ=0. No commutation with an odd kinetic operator was needed.",
+      "proof_uk": "GL=B†WB ермітова, отже L зважено самоспряжений. Квадратична форма ψ†GLψ=(Bψ)†W(Bψ)≥0 зануляється саме при Bψ=0 за строгою додатністю W. Із Lψ=0 випливає нуль форми, а з Bψ=0 — Lψ=0. Комутування з непарним кінетичним оператором не потрібне.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122ConnectionWilson",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java",
+      "source_lines": [
+        121,
+        127
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java#L121-L127",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 11,
+          "text": "import mathematics.jordan.Session122ConnectionWilson;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 33,
+          "text": "public final Algebra<Session122ConnectionWilson.Request> connectionInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 34,
+          "text": "public final Algebra<Session122ConnectionWilson.Result> connections;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 35,
+          "text": "public final Algebra<Session122ConnectionWilson.TransportRequest> connectionTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 36,
+          "text": "public final Algebra<Session122ConnectionWilson.OverlapRequest> connectionOverlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 70,
+          "text": "connectionInputs=owner.carrier(\"SourceEdgeConnectionInputS122C1\",Session122ConnectionWilson.Request.class,\"Actual retained source graph, supplied metric-compatible graded links and odd edge coefficients; no full D input or native connection adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 71,
+          "text": "connections=owner.carrier(\"SourceEdgeConnectionWilsonS122C1\",Session122ConnectionWilson.Result.class,\"Assembled covariant incidence/Laplacian/Wilson-type blocks; complete parallel kernel and cycle-centralizer endomorphisms, not physical families or a gauge group\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 72,
+          "text": "owner.unary(\"source-edge-wilson-s122-c1\",connectionInputs,connections,true,Session122ConnectionWilson::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 73,
+          "text": "connectionTransports=owner.carrier(\"SourceEdgeConnectionFrameS122C1\",Session122ConnectionWilson.TransportRequest.class,\"Actual assembled parent and invertible local frames moving all equipment\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 74,
+          "text": "owner.unary(\"source-edge-wilson-frame-s122-c1\",connectionTransports,connections,true,Session122ConnectionWilson::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 75,
+          "text": "connectionOverlapInputs=owner.carrier(\"SourceEdgeOverlapInputS122C1\",Session122ConnectionWilson.OverlapRequest.class,\"Actual assembled Wilson parent, mass/spacing and checked-by-existing-engine sign certificate\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 76,
+          "text": "owner.unary(\"source-edge-overlap-input-s122-c1\",connectionOverlapInputs,overlapInputs,true,Session122ConnectionWilson::overlapInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Weights and links are supplied, not derived physical geometry.",
+      "physical_interpretation_and_limits": "Weights and links are supplied, not derived physical geometry.",
+      "limitations_uk": "Ваги та зв’язки задані, а не виведені з фізичної геометрії.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.4",
+      "supplement_locator": "G.4"
+    },
+    {
+      "id": "T17",
+      "title": "Odd edge operator and Wilson Hermiticity",
+      "title_uk": "Непарний реберний оператор і ермітовість Вільсона",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "With Q_st+=wCU and Q_ts+=−(wCU)#, Q#=−Q and γQ=−Qγ. For D_W=Q+rL, D_W#=γD_Wγ.",
+      "statement_uk": "За Q_st+=wCU і Q_ts+=−(wCU)# маємо Q#=−Q та γQ=−Qγ. Для D_W=Q+rL: D_W#=γD_Wγ.",
+      "hypotheses": "U†G_sU=G_t, γ_sU=Uγ_t; C#=C and {C,γ_s}=0; γ_v self-adjoint involutions.",
+      "hypotheses_uk": "U†G_sU=G_t, γ_sU=Uγ_t; C#=C, {C,γ_s}=0; γ_v самоспряжені інволюції.",
+      "proof": "The reverse block is defined as the negative endpoint-metric adjoint, so skew-adjointness holds edge by edge and survives summation. γ_sCU=−CUγ_t proves oddness, including reverse blocks. The incidence relation Bγ=γ_edge B gives [L,γ]=0 because links intertwine the gradings. Hence D_W#=−Q+rL=γ(Q+rL)γ. This is a construction theorem conditional on the given equipment.",
+      "proof_uk": "Зворотний блок є мінусом спряження з метриками кінців, тому кососамоспряженість виконується для кожного ребра й суми. Рівність γ_sCU=−CUγ_t доводить непарність. З Bγ=γ_edge B та сумісності зв’язків випливає [L,γ]=0. Тому D_W#=−Q+rL=γ(Q+rL)γ. Це теорема конструкції за заданого оснащення.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122ConnectionWilson",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java",
+      "source_lines": [
+        121,
+        127
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java#L121-L127",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 11,
+          "text": "import mathematics.jordan.Session122ConnectionWilson;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 33,
+          "text": "public final Algebra<Session122ConnectionWilson.Request> connectionInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 34,
+          "text": "public final Algebra<Session122ConnectionWilson.Result> connections;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 35,
+          "text": "public final Algebra<Session122ConnectionWilson.TransportRequest> connectionTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 36,
+          "text": "public final Algebra<Session122ConnectionWilson.OverlapRequest> connectionOverlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 70,
+          "text": "connectionInputs=owner.carrier(\"SourceEdgeConnectionInputS122C1\",Session122ConnectionWilson.Request.class,\"Actual retained source graph, supplied metric-compatible graded links and odd edge coefficients; no full D input or native connection adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 71,
+          "text": "connections=owner.carrier(\"SourceEdgeConnectionWilsonS122C1\",Session122ConnectionWilson.Result.class,\"Assembled covariant incidence/Laplacian/Wilson-type blocks; complete parallel kernel and cycle-centralizer endomorphisms, not physical families or a gauge group\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 72,
+          "text": "owner.unary(\"source-edge-wilson-s122-c1\",connectionInputs,connections,true,Session122ConnectionWilson::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 73,
+          "text": "connectionTransports=owner.carrier(\"SourceEdgeConnectionFrameS122C1\",Session122ConnectionWilson.TransportRequest.class,\"Actual assembled parent and invertible local frames moving all equipment\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 74,
+          "text": "owner.unary(\"source-edge-wilson-frame-s122-c1\",connectionTransports,connections,true,Session122ConnectionWilson::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 75,
+          "text": "connectionOverlapInputs=owner.carrier(\"SourceEdgeOverlapInputS122C1\",Session122ConnectionWilson.OverlapRequest.class,\"Actual assembled Wilson parent, mass/spacing and checked-by-existing-engine sign certificate\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 76,
+          "text": "owner.unary(\"source-edge-overlap-input-s122-c1\",connectionOverlapInputs,overlapInputs,true,Session122ConnectionWilson::overlapInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "J/link compatibility can have a nonzero defect; it is not silently imposed.",
+      "physical_interpretation_and_limits": "J/link compatibility can have a nonzero defect; it is not silently imposed.",
+      "limitations_uk": "Сумісність J зі зв’язками може мати ненульову нев’язку; її не нав’язують мовчки.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.5",
+      "supplement_locator": "G.5"
+    },
+    {
+      "id": "T18",
+      "title": "Noncommuting Wilson square",
+      "title_uk": "Некомутативний квадрат Вільсона",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For R=rL−mI, H=γ(Q+R) obeys H²=R²−Q²+[R,Q].",
+      "statement_uk": "Для R=rL−mI, H=γ(Q+R) маємо H²=R²−Q²+[R,Q].",
+      "hypotheses": "[R,γ]=0, {Q,γ}=0, γ²=I.",
+      "hypotheses_uk": "[R,γ]=0, {Q,γ}=0, γ²=I.",
+      "proof": "H²=γ(Q+R)γ(Q+R)=(R−Q)(R+Q)=R²−Q²+RQ−QR. The commutator is r[L,Q] and does not vanish for generic equipped graph data. Dropping it changes the operator and its sign problem.",
+      "proof_uk": "H²=γ(Q+R)γ(Q+R)=(R−Q)(R+Q)=R²−Q²+RQ−QR. Комутатор дорівнює r[L,Q] і загалом ненульовий. Його вилучення змінює оператор та задачу знака.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122ConnectionWilson",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java",
+      "source_lines": [
+        121,
+        127
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java#L121-L127",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 11,
+          "text": "import mathematics.jordan.Session122ConnectionWilson;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 33,
+          "text": "public final Algebra<Session122ConnectionWilson.Request> connectionInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 34,
+          "text": "public final Algebra<Session122ConnectionWilson.Result> connections;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 35,
+          "text": "public final Algebra<Session122ConnectionWilson.TransportRequest> connectionTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 36,
+          "text": "public final Algebra<Session122ConnectionWilson.OverlapRequest> connectionOverlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 70,
+          "text": "connectionInputs=owner.carrier(\"SourceEdgeConnectionInputS122C1\",Session122ConnectionWilson.Request.class,\"Actual retained source graph, supplied metric-compatible graded links and odd edge coefficients; no full D input or native connection adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 71,
+          "text": "connections=owner.carrier(\"SourceEdgeConnectionWilsonS122C1\",Session122ConnectionWilson.Result.class,\"Assembled covariant incidence/Laplacian/Wilson-type blocks; complete parallel kernel and cycle-centralizer endomorphisms, not physical families or a gauge group\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 72,
+          "text": "owner.unary(\"source-edge-wilson-s122-c1\",connectionInputs,connections,true,Session122ConnectionWilson::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 73,
+          "text": "connectionTransports=owner.carrier(\"SourceEdgeConnectionFrameS122C1\",Session122ConnectionWilson.TransportRequest.class,\"Actual assembled parent and invertible local frames moving all equipment\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 74,
+          "text": "owner.unary(\"source-edge-wilson-frame-s122-c1\",connectionTransports,connections,true,Session122ConnectionWilson::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 75,
+          "text": "connectionOverlapInputs=owner.carrier(\"SourceEdgeOverlapInputS122C1\",Session122ConnectionWilson.OverlapRequest.class,\"Actual assembled Wilson parent, mass/spacing and checked-by-existing-engine sign certificate\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 76,
+          "text": "owner.unary(\"source-edge-overlap-input-s122-c1\",connectionOverlapInputs,overlapInputs,true,Session122ConnectionWilson::overlapInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Commuting toy controls do not justify general commutation.",
+      "physical_interpretation_and_limits": "Commuting toy controls do not justify general commutation.",
+      "limitations_uk": "Комутативні іграшкові приклади не доводять загального комутування.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.6",
+      "supplement_locator": "G.6"
+    },
+    {
+      "id": "T19",
+      "title": "Forest and holonomy characterization of parallel sections",
+      "title_uk": "Остов і голономний опис паралельних перерізів",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "Choose one root per component and tree transports F_v. E embeds root variables as ψ_v=F_v z_root; cycle equations Zz=0 give ker B=E ker Z.",
+      "statement_uk": "Виберімо корінь кожної компоненти та деревні перенесення F_v. Вкладення E задає ψ_v=F_v z_root; циклові рівняння Zz=0 дають ker B=E ker Z.",
+      "hypotheses": "Invertible finite links, a spanning forest, the actual edge orientation U:t→s.",
+      "hypotheses_uk": "Оборотні скінченні зв’язки, остовний ліс і справжня орієнтація U:t→s.",
+      "proof": "The tree equations uniquely propagate root values using U or U⁻¹. Substituting ψ_v=F_vz into every remaining edge gives (F_s⁻¹U_eF_t−I)z=0. Stack these into Z. Every parallel section is uniquely obtained this way, and every root vector in ker Z solves all edges. E is injective because its root blocks are identity. Combining T16 proves ker L=ker B=E ker Z. Different forests change root coordinates, not the actual subspace.",
+      "proof_uk": "Деревні рівняння однозначно поширюють кореневі значення через U або U⁻¹. Підстановка в решту ребер дає (F_s⁻¹U_eF_t−I)z=0; їх складають у Z. Кожен паралельний переріз однозначно має цей вигляд, і кожен z∈ker Z розв’язує всі ребра. E ін’єктивне, бо кореневі блоки одиничні. Разом із T16: ker L=ker B=E ker Z. Інший остов змінює координати, а не підпростір.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122ConnectionWilson",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java",
+      "source_lines": [
+        121,
+        127
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java#L121-L127",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 11,
+          "text": "import mathematics.jordan.Session122ConnectionWilson;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 33,
+          "text": "public final Algebra<Session122ConnectionWilson.Request> connectionInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 34,
+          "text": "public final Algebra<Session122ConnectionWilson.Result> connections;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 35,
+          "text": "public final Algebra<Session122ConnectionWilson.TransportRequest> connectionTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 36,
+          "text": "public final Algebra<Session122ConnectionWilson.OverlapRequest> connectionOverlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 70,
+          "text": "connectionInputs=owner.carrier(\"SourceEdgeConnectionInputS122C1\",Session122ConnectionWilson.Request.class,\"Actual retained source graph, supplied metric-compatible graded links and odd edge coefficients; no full D input or native connection adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 71,
+          "text": "connections=owner.carrier(\"SourceEdgeConnectionWilsonS122C1\",Session122ConnectionWilson.Result.class,\"Assembled covariant incidence/Laplacian/Wilson-type blocks; complete parallel kernel and cycle-centralizer endomorphisms, not physical families or a gauge group\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 72,
+          "text": "owner.unary(\"source-edge-wilson-s122-c1\",connectionInputs,connections,true,Session122ConnectionWilson::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 73,
+          "text": "connectionTransports=owner.carrier(\"SourceEdgeConnectionFrameS122C1\",Session122ConnectionWilson.TransportRequest.class,\"Actual assembled parent and invertible local frames moving all equipment\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 74,
+          "text": "owner.unary(\"source-edge-wilson-frame-s122-c1\",connectionTransports,connections,true,Session122ConnectionWilson::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 75,
+          "text": "connectionOverlapInputs=owner.carrier(\"SourceEdgeOverlapInputS122C1\",Session122ConnectionWilson.OverlapRequest.class,\"Actual assembled Wilson parent, mass/spacing and checked-by-existing-engine sign certificate\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 76,
+          "text": "owner.unary(\"source-edge-overlap-input-s122-c1\",connectionOverlapInputs,overlapInputs,true,Session122ConnectionWilson::overlapInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Parallel-section dimension is not family number.",
+      "physical_interpretation_and_limits": "Parallel-section dimension is not family number.",
+      "limitations_uk": "Розмірність паралельних перерізів не є числом сімей.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.7",
+      "supplement_locator": "G.7"
+    },
+    {
+      "id": "T20",
+      "title": "Parallel endomorphisms as a simultaneous commutant",
+      "title_uk": "Паралельні ендоморфізми як спільний комутант",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "Parallel vertex endomorphisms correspond to root endomorphisms commuting with all based holonomies.",
+      "statement_uk": "Паралельні ендоморфізми вершин відповідають ендоморфізмам кореня, що комутують з усіма базованими голономіями.",
+      "hypotheses": "Same equipped connection as T19 and endomorphism transport T_sU=UT_t.",
+      "hypotheses_uk": "Та сама оснащена зв’язність, що в T19, і перенесення T_sU=UT_t.",
+      "proof": "Tree equations give T_v=F_v A F_v⁻¹. A non-tree edge then gives A(F_s⁻¹UF_t)=(F_s⁻¹UF_t)A. Conversely any simultaneous commutant element defines a parallel endomorphism. Addition and composition agree, giving an algebra isomorphism componentwise. Its skew-adjoint part is a compact infinitesimal symmetry only relative to the supplied positive metric.",
+      "proof_uk": "На дереві T_v=F_v A F_v⁻¹. Решта ребер дає A(F_s⁻¹UF_t)=(F_s⁻¹UF_t)A. Навпаки, кожен елемент спільного комутанта визначає паралельний ендоморфізм. Додавання й композиція узгоджені, тому це ізоморфізм алгебр покомпонентно. Кососпряжена частина є компактною інфінітезимальною симетрією лише відносно заданої додатної метрики.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122ConnectionWilson",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java",
+      "source_lines": [
+        121,
+        127
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java#L121-L127",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 11,
+          "text": "import mathematics.jordan.Session122ConnectionWilson;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 33,
+          "text": "public final Algebra<Session122ConnectionWilson.Request> connectionInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 34,
+          "text": "public final Algebra<Session122ConnectionWilson.Result> connections;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 35,
+          "text": "public final Algebra<Session122ConnectionWilson.TransportRequest> connectionTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 36,
+          "text": "public final Algebra<Session122ConnectionWilson.OverlapRequest> connectionOverlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 70,
+          "text": "connectionInputs=owner.carrier(\"SourceEdgeConnectionInputS122C1\",Session122ConnectionWilson.Request.class,\"Actual retained source graph, supplied metric-compatible graded links and odd edge coefficients; no full D input or native connection adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 71,
+          "text": "connections=owner.carrier(\"SourceEdgeConnectionWilsonS122C1\",Session122ConnectionWilson.Result.class,\"Assembled covariant incidence/Laplacian/Wilson-type blocks; complete parallel kernel and cycle-centralizer endomorphisms, not physical families or a gauge group\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 72,
+          "text": "owner.unary(\"source-edge-wilson-s122-c1\",connectionInputs,connections,true,Session122ConnectionWilson::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 73,
+          "text": "connectionTransports=owner.carrier(\"SourceEdgeConnectionFrameS122C1\",Session122ConnectionWilson.TransportRequest.class,\"Actual assembled parent and invertible local frames moving all equipment\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 74,
+          "text": "owner.unary(\"source-edge-wilson-frame-s122-c1\",connectionTransports,connections,true,Session122ConnectionWilson::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 75,
+          "text": "connectionOverlapInputs=owner.carrier(\"SourceEdgeOverlapInputS122C1\",Session122ConnectionWilson.OverlapRequest.class,\"Actual assembled Wilson parent, mass/spacing and checked-by-existing-engine sign certificate\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 76,
+          "text": "owner.unary(\"source-edge-overlap-input-s122-c1\",connectionOverlapInputs,overlapInputs,true,Session122ConnectionWilson::overlapInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Not automatically the physical gauge algebra.",
+      "physical_interpretation_and_limits": "Not automatically the physical gauge algebra.",
+      "limitations_uk": "Не є автоматично фізичною калібрувальною алгеброю.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.12",
+      "supplement_locator": "G.12"
+    },
+    {
+      "id": "T21",
+      "title": "Same-parent action and coordinate naturality",
+      "title_uk": "Та сама батьківська дія й координатна натуральність",
+      "classification": [
+        "CONDITIONAL_PROVED",
+        "FINITE_EXACT"
+      ],
+      "statement": "The overlap action uses the same parent M,G,α and replacement D; transporting all matrices under an invertible frame preserves the action by congruence.",
+      "statement_uk": "Дія перекриття використовує ті самі M,G,α і новий D; перенесення всіх матриць за оборотної зміни репера зберігає дію конгруенцією.",
+      "hypotheses": "Actual source/action parent identity, not merely equal dimensions; all local equipment transformed.",
+      "hypotheses_uk": "Тотожність справжнього батьківського джерела/дії, а не лише розмірності; переноситься все оснащення.",
+      "proof": "If ψ=Fξ, the bilinear transforms as B′=FᵀBF and H′=FᵀHF, and ½ψᵀHψ=½ξᵀH′ξ. The antilinear real structure transforms as M′=F⁻¹M Fbar, the pairing as G′=F†GF and D′=F⁻¹DF; these give M′†G′D′=FᵀM†GDF. Positivity and sign conditions are invariant under the corresponding similarity/congruence. Transforming D alone would not suffice.",
+      "proof_uk": "За ψ=Fξ маємо B′=FᵀBF, H′=FᵀHF й рівність дій. Антилінійна структура змінюється як M′=F⁻¹M Fbar, спарювання G′=F†GF, оператор D′=F⁻¹DF. Тоді M′†G′D′=FᵀM†GDF. Додатність і знакові умови інваріантні за відповідних подібностей/конгруенцій. Перенесення лише D недостатнє.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122OverlapSource",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java",
+      "source_lines": [
+        82,
+        97
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java#L82-L97",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 10,
+          "text": "import mathematics.jordan.Session122OverlapSource;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 29,
+          "text": "public final Algebra<Session122OverlapSource.Request> overlapInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 30,
+          "text": "public final Algebra<Session122OverlapSource.Result> overlaps;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 31,
+          "text": "public final Algebra<Session122OverlapSource.TransportRequest> overlapTransports;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 32,
+          "text": "public final Algebra<Session122OverlapSource.AnomalyRequest> overlapAnomalyInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 62,
+          "text": "overlapInputs=owner.carrier(\"CertifiedSourceOverlapInputS122\",Session122OverlapSource.Request.class,\"Actual full source Wilson blocks, grading and checked rational sign certificate; no physical adoption\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 63,
+          "text": "overlaps=owner.carrier(\"CertifiedSourceOverlapS122\",Session122OverlapSource.Result.class,\"Full equipped overlap, derived finite grading/index and same-object odd action; not physical families or SM\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 64,
+          "text": "owner.unary(\"certified-source-overlap-s122\",overlapInputs,overlaps,true,Session122OverlapSource::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 66,
+          "text": "overlapTransports=owner.carrier(\"CertifiedOverlapFrameInputS122\",Session122OverlapSource.TransportRequest.class,\"Actual previous overlap and invertible block-local coordinates; not a universal physical transporter\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 67,
+          "text": "owner.unary(\"certified-overlap-frame-s122\",overlapTransports,overlaps,true,Session122OverlapSource::transport);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 68,
+          "text": "overlapAnomalyInputs=owner.carrier(\"CertifiedOverlapAnomalyInputS122\",Session122OverlapSource.AnomalyRequest.class,\"Same actual overlap action and computed S121 symmetry; derived finite grading must commute\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 69,
+          "text": "owner.unary(\"certified-overlap-anomaly-input-s122\",overlapAnomalyInputs,anomalyInputs,true,Session122OverlapSource::anomalyInput);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Naturality does not derive the physical frame, domain or real structure.",
+      "physical_interpretation_and_limits": "Naturality does not derive the physical frame, domain or real structure.",
+      "limitations_uk": "Натуральність не виводить фізичного репера, області або дійсної структури.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement G.13",
+      "supplement_locator": "G.13"
+    },
+    {
+      "id": "T22",
+      "title": "Fresh independent S122 coefficient replay",
+      "title_uk": "Нове незалежне коефіцієнтне відтворення S122",
+      "classification": [
+        "FINITE_CONTROL",
+        "FINITE_EXACT"
+      ],
+      "statement": "Pinned exported overlap, connection and native-isotropy controls pass separate Python reconstructions; counts and export hashes are recorded in evidence receipts.",
+      "statement_uk": "Зафіксовані експортовані контролі перекриття, зв’язності та власної ізотропії проходять окремі реконструкції Python; числа й хеші наведено в протоколах.",
+      "hypotheses": "Committed exact JSON exports; Python rational complex arithmetic; no fresh Java export generation.",
+      "hypotheses_uk": "Закомічені точні JSON-експорти; раціональна комплексна арифметика Python; без нового генерування Java.",
+      "proof": "This is a reproducible finite verification statement, not a symbolic proof of every source implementation. The replay rebuilds operators from primitive exported data, then compares calculated identities and outputs. Independence is algorithmic within the shared export/schema; it does not independently establish that the physical CCDR source uniquely supplies those inputs. Later verifiers reuse base arithmetic and some controls; counts must not be summed.",
+      "proof_uk": "Це відтворювана скінченна перевірка, а не символічне доведення кожної реалізації. Перевірник відбудовує оператори з первинних експортованих даних і порівнює тотожності та виходи. Незалежність алгоритмічна в межах спільного експорту/схеми; вона не доводить фізичного походження входів. Пізніші перевірники повторно використовують арифметику й контролі, тому числа не підсумовуються.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session122NativeIsotropy",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java",
+      "source_lines": [
+        51,
+        76
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java#L51-L76",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 12,
+          "text": "import mathematics.jordan.Session122NativeIsotropy;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 37,
+          "text": "public final Algebra<Session122NativeIsotropy.Result> nativeIsotropies;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 38,
+          "text": "public final Algebra<Session122NativeIsotropy.ArrowRequest> nativeIsotropyArrowInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 39,
+          "text": "public final Algebra<Session122NativeIsotropy.Arrow> nativeIsotropyArrows;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 40,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeRequest> nativeEdgeInputs;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 41,
+          "text": "public final Algebra<Session122NativeIsotropy.EdgeComparison> nativeEdges;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 77,
+          "text": "nativeIsotropies=owner.carrier(\"NativeConfigurationIsotropyS122C2\",Session122NativeIsotropy.Result.class,\"Actual native pure-spinor configuration ray/vector/span stabilizers, phase characters and distinct induced Hom action; not physical gauge selection\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 78,
+          "text": "owner.unary(\"native-source-isotropy-s122-c2\",owner.session115.session116.session117.session118.generated,nativeIsotropies,true,Session122NativeIsotropy::construct);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 79,
+          "text": "nativeIsotropyArrowInputs=owner.carrier(\"NativeIsotropyArrowInputS122C2\",Session122NativeIsotropy.ArrowRequest.class,\"Identical actual S118 source-arrow endpoints and native isotropy results\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 80,
+          "text": "nativeIsotropyArrows=owner.carrier(\"NativeIsotropyArrowS122C2\",Session122NativeIsotropy.Arrow.class,\"Actual isotropy inclusion, phase-character square and induced Hom module restriction\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 81,
+          "text": "owner.unary(\"native-isotropy-restriction-s122-c2\",nativeIsotropyArrowInputs,nativeIsotropyArrows,true,Session122NativeIsotropy::restrict);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 82,
+          "text": "nativeEdgeInputs=owner.carrier(\"NativeEdgeIsotropyInputS122C2\",Session122NativeIsotropy.EdgeRequest.class,\"Existing actual A1 edge address, not selected charges or a gauge algebra\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 83,
+          "text": "nativeEdges=owner.carrier(\"NativeEdgeIsotropyComparisonS122C2\",Session122NativeIsotropy.EdgeComparison.class,\"Raw native rays versus orthogonalized and existing Peirce-trace marked pair; actual common embedding and failure defects\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java",
+          "line": 84,
+          "text": "owner.unary(\"native-edge-isotropy-s122-c2\",nativeEdgeInputs,nativeEdges,true,Session122NativeIsotropy::compare);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Maven, full module, CI, Lean, Java8 NOT_RUN_TOOL_UNAVAILABLE.",
+      "physical_interpretation_and_limits": "Maven, full module, CI, Lean, Java8 NOT_RUN_TOOL_UNAVAILABLE.",
+      "limitations_uk": "Maven, увесь модуль, CI, Lean, Java8: NOT_RUN_TOOL_UNAVAILABLE.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement I.1",
+      "supplement_locator": "I.1"
+    }
+  ],
+  "publication_author": "Rakovskyi Dmytro"
+}

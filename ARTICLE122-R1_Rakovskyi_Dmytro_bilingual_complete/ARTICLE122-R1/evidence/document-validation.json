@@ -1,0 +1,111 @@
+[
+  {
+    "check": "DOCX_SCHEMA",
+    "file": "MAIN_ARTICLE.docx",
+    "status": "PASS",
+    "repair": [
+      "Added default PNG content type; existing per-image overrides retained",
+      "Ordered m:count before m:mcJc to match ISO OOXML schema",
+      "Ordered m:count before m:mcJc to match ISO OOXML schema",
+      "Ordered m:count before m:mcJc to match ISO OOXML schema"
+    ],
+    "native_math_objects": 200,
+    "embedded_images": 4,
+    "validator_output": "\nParagraphs: 0 → 555 (+555)\nAll validations PASSED!\n"
+  },
+  {
+    "check": "DOCX_SCHEMA",
+    "file": "MAIN_ARTICLE_UK.docx",
+    "status": "PASS",
+    "repair": [
+      "Added default PNG content type; existing per-image overrides retained",
+      "Ordered m:count before m:mcJc to match ISO OOXML schema",
+      "Ordered m:count before m:mcJc to match ISO OOXML schema",
+      "Ordered m:count before m:mcJc to match ISO OOXML schema"
+    ],
+    "native_math_objects": 195,
+    "embedded_images": 4,
+    "validator_output": "\nParagraphs: 0 → 554 (+554)\nAll validations PASSED!\n"
+  },
+  {
+    "check": "DOCX_SCHEMA",
+    "file": "MATHEMATICAL_SUPPLEMENT.docx",
+    "status": "PASS",
+    "repair": [],
+    "native_math_objects": 33,
+    "embedded_images": 0,
+    "validator_output": "\nParagraphs: 0 → 1492 (+1492)\nAll validations PASSED!\n"
+  },
+  {
+    "check": "DOCX_SCHEMA",
+    "file": "MATHEMATICAL_SUPPLEMENT_UK.docx",
+    "status": "PASS",
+    "repair": [],
+    "native_math_objects": 32,
+    "embedded_images": 0,
+    "validator_output": "\nParagraphs: 0 → 1492 (+1492)\nAll validations PASSED!\n"
+  },
+  {
+    "check": "JSON_PARSE",
+    "status": "PASS",
+    "files": [
+      "CODE_MATHEMATICS_CATALOGUE.json",
+      "DELIVERY_RECEIPT.json",
+      "JORDAN_FOUNDATION_THEOREM_REGISTER.json",
+      "PATH_DOSSIERS.json",
+      "SOURCE_MANIFEST.json",
+      "THEOREM_REGISTER.json",
+      "evidence/FINAL_PACKAGE_CHECK.json",
+      "evidence/HISTORICAL_JAVA_SUMMARY.json",
+      "evidence/HTML_MATHML_VALIDATION.json",
+      "evidence/S122_CONNECTIONS.json",
+      "evidence/S122_NATIVE_ISOTROPY.json",
+      "evidence/S122_OVERLAPS.json",
+      "evidence/committed-history-c1.json",
+      "evidence/committed-history-c2.json",
+      "evidence/committed-history-main.json",
+      "evidence/connection-adversarial.json",
+      "evidence/connection.json",
+      "evidence/conversion.json",
+      "evidence/document-validation.json",
+      "evidence/isotropy.json",
+      "evidence/overlap-adversarial.json",
+      "evidence/overlap.json",
+      "evidence/pdf-metadata.json"
+    ]
+  },
+  {
+    "check": "CSV_ROUNDTRIP",
+    "status": "PASS",
+    "records": 30
+  },
+  {
+    "check": "MAIN_COVERAGE",
+    "status": "PASS",
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "numbered_sections_each": 40,
+    "nine_path_sections_each": 9
+  },
+  {
+    "check": "SUPPLEMENT_COVERAGE",
+    "status": "PASS",
+    "parts_each": "A–I"
+  },
+  {
+    "check": "PINNED_LINE_RANGES",
+    "status": "PASS",
+    "unique_ranges": 182,
+    "note": "Existence and bounds checked against pinned extracted text; web reachability not claimed per individual URL."
+  },
+  {
+    "check": "BILINGUAL_DISPLAY_EQUATIONS",
+    "status": "PASS",
+    "en_count": 21,
+    "uk_count": 21,
+    "only_en": [],
+    "only_uk": []
+  }
+]

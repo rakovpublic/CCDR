@@ -1,0 +1,696 @@
+{
+  "schema": "ARTICLE122_CLAIM_V1",
+  "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+  "records": [
+    {
+      "id": "J01",
+      "title": "Actual rational Albert carrier and product",
+      "title_uk": "Справжній раціональний носій Альберта й добуток",
+      "classification": [
+        "FINITE_EXACT"
+      ],
+      "statement": "The stored 27 coordinates are a Hermitian octonion matrix, with product A∘B=(AB+BA)/2.",
+      "statement_uk": "Збережені 27 координат задають ермітову октоніонну матрицю з добутком A∘B=(AB+BA)/2.",
+      "hypotheses": "Native division-octonion multiplication/conjugation table; rational arithmetic without overflow.",
+      "hypotheses_uk": "Власна таблиця множення/спряження октоніонів із діленням; раціональна арифметика без переповнення.",
+      "proof": "This is an executable definition, not a new abstract theorem. Conjugation reverses each two-factor octonion product. Swapping matrix indices therefore sends AB to BA under adjoint, so the symmetrized matrix is Hermitian. The diagonal is rational and the six off-diagonal entries are determined by three octonions: 3+3·8=27. Commutativity follows by swapping A and B. The Jordan identity requires the additional standard Albert identity or its full coefficient certificate; it does not follow from commutativity alone.",
+      "proof_uk": "Це виконуване означення, а не нова абстрактна теорема. Спряження обертає порядок кожного двофакторного октоніонного добутку. Тому ермітове спряження переводить AB у BA, а симетризована матриця ермітова. Діагональ раціональна; решта визначається трьома октоніонами: 3+3·8=27. Комутативність очевидна з перестановки A,B. Йорданова тотожність потребує додаткової стандартної тотожності Альберта або повного коефіцієнтного сертифіката.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "jordan",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        21,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L21-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No physical meaning is implied by 27 coordinates. General identity proof not replaced by a few examples.",
+      "physical_interpretation_and_limits": "No physical meaning is implied by 27 coordinates. General identity proof not replaced by a few examples.",
+      "limitations_uk": "27 координат не задають фізичного змісту; приклади не замінюють загального доведення.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.1",
+      "supplement_locator": "A.1"
+    },
+    {
+      "id": "J02",
+      "title": "Primitive Albert Peirce dimensions and projectors",
+      "title_uk": "Розмірності й проєктори Пірса для примітивного елемента Альберта",
+      "classification": [
+        "GENERAL_PROVED",
+        "FINITE_EXACT"
+      ],
+      "statement": "For e=diag(1,0,0), L_e has eigenvalue multiplicities (1,16,10) at (1,1/2,0). P₁=2L_e²−L_e, P½=4(L_e−L_e²), P₀=I−3L_e+2L_e².",
+      "statement_uk": "Для e=diag(1,0,0) кратності власних значень (1,1/2,0) оператора L_e дорівнюють (1,16,10); проєктори: P₁=2L_e²−L_e, P½=4(L_e−L_e²), P₀=I−3L_e+2L_e².",
+      "hypotheses": "The specific rational carrier and displayed primitive diagonal idempotent; characteristic not 2.",
+      "hypotheses_uk": "Конкретний раціональний носій і наведений примітивний діагональний ідемпотент; характеристика не 2.",
+      "proof": "Direct multiplication gives L_e(a,b,c,x,y,z)=(a,0,0,x/2,y/2,0). Thus a is the 1-space, x,y give sixteen half-eigenvectors, and b,c,z give ten zero-eigenvectors. Substituting each eigenvalue into the three interpolation polynomials gives 1 on its own space and 0 on the others; their sum is I and their products vanish pairwise. This is a full coordinate proof for this carrier, not a random test.",
+      "proof_uk": "Пряме множення дає L_e(a,b,c,x,y,z)=(a,0,0,x/2,y/2,0). Координата a задає одновимірний простір; x,y — 16 напіввласних напрямів; b,c,z — 10 нульових. Кожен інтерполяційний поліном дорівнює одиниці на своєму власному значенні й нулю на інших. Їхня сума I, а попарні добутки нульові. Це повне координатне доведення для заданого носія.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "jordan",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        21,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L21-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "These are not the bi-Cayley (1,10,5) dimensions and not spatial dimensions.",
+      "physical_interpretation_and_limits": "These are not the bi-Cayley (1,10,5) dimensions and not spatial dimensions.",
+      "limitations_uk": "Це не розмірності бі-Келі (1,10,5) і не просторові розмірності.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.2",
+      "supplement_locator": "A.2"
+    },
+    {
+      "id": "J03",
+      "title": "Conditional cubic adjoint inverse",
+      "title_uk": "Умовна оберненість через кубічний приєднаний елемент",
+      "classification": [
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "If the implemented cubic residual vanishes and N(A)≠0, then A∘(A#/N(A))=1.",
+      "statement_uk": "Якщо реалізована кубічна нев’язка нульова й N(A)≠0, то A∘(A#/N(A))=1.",
+      "hypotheses": "A#=A²−t(A)A+s(A)1; A³=A∘A²; the stated zero residual.",
+      "hypotheses_uk": "A#=A²−t(A)A+s(A)1; A³=A∘A²; нульова зазначена нев’язка.",
+      "proof": "Bilinearity gives A∘A#=A³−t(A)A²+s(A)A. The zero residual says this equals N(A)1. Divide by nonzero N(A). This proves the implication and does not silently certify the cubic identity for every input. The native conventional Albert theorem supplies that stronger identity when its standard hypotheses are invoked.",
+      "proof_uk": "За білінійністю A∘A#=A³−t(A)A²+s(A)A. Нуль нев’язки означає рівність N(A)1. Ділення на ненульове N(A) дає висновок. Доведено саме імплікацію, а не автоматичне занулення нев’язки для кожного входу. Сильніше твердження потребує стандартної теореми Альберта з її гіпотезами.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "inverse",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        29,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L29-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "N=0 is rejected. Existence of residual() is not a universal certificate.",
+      "physical_interpretation_and_limits": "N=0 is rejected. Existence of residual() is not a universal certificate.",
+      "limitations_uk": "N=0 відхиляється. Наявність методу нев’язки не є універсальним сертифікатом.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.3",
+      "supplement_locator": "A.3"
+    },
+    {
+      "id": "J04",
+      "title": "Multilinear pair-identity exhaustion",
+      "title_uk": "Вичерпна перевірка мультилінійної тотожності пари",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For fixed structure tensors, a successful exact zero check on every basis five-tuple proves the multilinear Jordan-pair identity on the full carrier.",
+      "statement_uk": "Для фіксованих структурних тензорів точне занулення на кожній базисній п’ятірці доводить мультилінійну тотожність йорданової пари на всьому носії.",
+      "hypotheses": "Both signs and all basis five-tuples checked; common denominators handled exactly; no unchecked overflow.",
+      "hypotheses_uk": "Перевірено обидва знаки й усі базисні п’ятірки; знаменники враховано точно; немає невиявленого переповнення.",
+      "proof": "Let F(a,b,c,d,e) be the difference of the two sides of the pair identity. Each structure-tensor contraction is linear in each of its five arguments. Expand a=Σa_i e_i and similarly the other arguments. F is the sum of the coefficient products times F(e_i,e_j,e_k,e_l,e_m). If every latter value is zero, every F is zero. The checked integer implementation must retain exact scaling and reject overflow. A constructor not running this loop supplies no such certificate.",
+      "proof_uk": "Різниця F(a,b,c,d,e) двох частин тотожності лінійна за кожним із п’яти аргументів. Розклад кожного аргументу за базисом перетворює F на суму добутків коефіцієнтів і значень F на базисних п’ятірках. Якщо всі ці значення нульові, то F тотожно нульова. Цілочисельна реалізація повинна точно зберігати масштаб і відхиляти переповнення. Конструктор, який цикл не запускає, такого сертифіката не надає.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "JordanPairStructure",
+      "source_method": "pairIdentity",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java",
+      "source_lines": [
+        125,
+        150
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java#L125-L150",
+      "registered_operation_references": [],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/JordanPairGenericExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/BiCayleyJordanPairExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/AlbertJordanPairExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "This is a theorem about successful exhaustion, not a fresh run of the full Albert certificate in this edition.",
+      "physical_interpretation_and_limits": "This is a theorem about successful exhaustion, not a fresh run of the full Albert certificate in this edition.",
+      "limitations_uk": "Це теорема про успішний вичерпний перебір, а не новий запуск повного сертифіката Альберта в цьому виданні.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.4",
+      "supplement_locator": "A.4"
+    },
+    {
+      "id": "J05",
+      "title": "Inner-operator closure from the pair identity",
+      "title_uk": "Замкненість внутрішніх операторів із тотожності пари",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "[D(a,b),D(c,d)]=D(D(a,b)c,d)−D(c,D(b,a)d); δ(a,b)=(D(a,b),−D(b,a)) closes under commutator.",
+      "statement_uk": "[D(a,b),D(c,d)]=D(D(a,b)c,d)−D(c,D(b,a)d); δ(a,b)=(D(a,b),−D(b,a)) замкнені відносно комутатора.",
+      "hypotheses": "A certified Jordan pair over a characteristic-zero field; D(a,b)z={a,b,z}.",
+      "hypotheses_uk": "Сертифікована йорданова пара над полем характеристики нуль; D(a,b)z={a,b,z}.",
+      "proof": "Apply the pair identity to z and move D(c,d)D(a,b)z to the left. Equality on every z proves the operator identity. Apply the same identity to the opposite sign to obtain closure simultaneously on V−. Bilinearity then gives the displayed span closure. The TKK Lie algebra uses V+⊕g₀⊕V− with same-grade brackets zero, [x+,y−]=δ(x,y), and the indicated actions. Jacobi with one zero-grade entry follows from the operator identity; Jacobi with two positive and one negative follows from symmetry of the outer triple slots, and the other signs follow similarly. This proves the algebraic construction under the pair hypotheses, not the name of a real form.",
+      "proof_uk": "Застосуємо тотожність пари до z й перенесемо D(c,d)D(a,b)z ліворуч. Рівність для кожного z дає операторну тотожність; для протилежного знака отримуємо замкненість на V−. Білінійність дає замкненість оболонки. У TKK береться V+⊕g₀⊕V−, дужки однакових ненульових градацій нульові, [x+,y−]=δ(x,y). Якобі з нульовою градацією випливає з операторної тотожності, а з двома додатними й однією від’ємною — із симетрії крайніх аргументів. Це доводить конструкцію за гіпотезами пари, але не визначає дійсної форми.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "JordanPairStructure",
+      "source_method": "innerDerivations",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java",
+      "source_lines": [
+        176,
+        201
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/JordanPairStructure.java#L176-L201",
+      "registered_operation_references": [],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/JordanPairGenericExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/BiCayleyJordanPairExactTest.java",
+        "groupimp/src/test/java/mathematics/jordan/AlbertJordanPairExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Exceptional type and real form require additional structural certificates, not dimension alone.",
+      "physical_interpretation_and_limits": "Exceptional type and real form require additional structural certificates, not dimension alone.",
+      "limitations_uk": "Винятковий тип і дійсна форма потребують структурних сертифікатів, а не лише розмірності.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.5",
+      "supplement_locator": "A.5"
+    },
+    {
+      "id": "J06",
+      "title": "Quadratic representation is an explicit Jordan operator",
+      "title_uk": "Квадратичне представлення як явний йорданів оператор",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "U_x=2L_x²−L_{x²} is quadratic in x; U_1=I and U_e=L_e(2L_e−I)=P₁ for the displayed Albert idempotent.",
+      "statement_uk": "U_x=2L_x²−L_{x²} квадратичне за x; U_1=I та U_e=L_e(2L_e−I)=P₁ для наведеного ідемпотента Альберта.",
+      "hypotheses": "Unital Jordan product; this is a mathematical reconstruction from native multiplication, not a separately certified registry operation.",
+      "hypotheses_uk": "Унітальний йорданів добуток; математична реконструкція з власного множення, а не окремо сертифікована зареєстрована операція.",
+      "proof": "L_x is linear in x, while x² is quadratic. Thus the displayed formula is quadratic. L_1=I yields U_1=2I−I. For e²=e, U_e=2L_e²−L_e, the first Peirce projector by J02. No universal automorphism-group assertion is inferred from this calculation.",
+      "proof_uk": "L_x лінійний за x, а x² квадратичний, тому U_x квадратичний. Із L_1=I отримуємо U_1=I. За e²=e маємо U_e=2L_e²−L_e, тобто перший проєктор Пірса з J02. Твердження про повну групу автоморфізмів звідси не випливає.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "AlbertJordanElement",
+      "source_method": "jordan",
+      "source_file": "groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java",
+      "source_lines": [
+        21,
+        35
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/linear/AlbertJordanElement.java#L21-L35",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 2,
+          "text": "import mathematics.linear.AlbertJordanElement;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 4,
+          "text": "public final class AlbertJordanAlgebra extends ConcreteAlgebra<AlbertJordanElement>{"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 6,
+          "text": "super(carrier(\"AlbertJordan(Q)\",AlbertJordanElement.class,\"Exceptional Hermitian 3x3 division-octonion Jordan algebra\",a->true),m.unit);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 7,
+          "text": "closed(\"add\",false,AlbertJordanElement::add);closed(\"jordan\",false,AlbertJordanElement::jordan);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 8,
+          "text": "binary(\"scale\",algebra(),m.rationals.algebra(),algebra(),false,AlbertJordanElement::scale);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 9,
+          "text": "unary(\"from-coordinates\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::new);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 10,
+          "text": "unary(\"from-diagonal\",m.finiteVectors.algebra(),algebra(),true,AlbertJordanElement::diagonal);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 11,
+          "text": "unary(\"coordinates\",algebra(),m.finiteVectors.algebra(),false,AlbertJordanElement::coordinates);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 12,
+          "text": "unary(\"unit\",m.unit,algebra(),false,u->AlbertJordanElement.unit());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 13,
+          "text": "unary(\"trace\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::trace);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 14,
+          "text": "unary(\"cubic-determinant\",algebra(),m.rationals.algebra(),false,AlbertJordanElement::determinant);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 15,
+          "text": "unary(\"quadratic-adjoint\",algebra(),algebra(),false,AlbertJordanElement::adjoint);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 16,
+          "text": "unary(\"inverse\",algebra(),algebra(),true,AlbertJordanElement::inverse);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 17,
+          "text": "unary(\"cubic-residual\",algebra(),algebra(),false,AlbertJordanElement::cubicResidual);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 18,
+          "text": "unary(\"left-action-matrix\",algebra(),m.rectangularMatrices.algebra(),false,AlbertJordanElement::leftMatrix);"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/AlbertJordanAlgebra.java",
+          "line": 20,
+          "text": "binary(\"equal\",algebra(),algebra(),m.booleans.algebra(),false,AlbertJordanElement::equals);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No separate U_x registration was established; this record is a derived operator formula, not invented executable provenance.",
+      "physical_interpretation_and_limits": "No separate U_x registration was established; this record is a derived operator formula, not invented executable provenance.",
+      "limitations_uk": "Окрему реєстрацію U_x не встановлено; це виведена операторна формула.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement A.6",
+      "supplement_locator": "A.6"
+    },
+    {
+      "id": "J07",
+      "title": "Actual annihilator/Fock intertwining criterion",
+      "title_uk": "Справжній критерій переплітання анулятора і Фока",
+      "classification": [
+        "CONDITIONAL_PROVED",
+        "FINITE_EXACT"
+      ],
+      "statement": "An invertible parity-split creation-monomial map intertwining every Clifford generator intertwines the full represented Clifford algebra; its even part identifies the 16-dimensional chiral carriers.",
+      "statement_uk": "Оборотне парнісно розщеплене відображення мономів народження, яке переплітає всі генератори Кліффорда, переплітає всю представлену алгебру; парна частина ототожнює 16-вимірні кіральні носії.",
+      "hypotheses": "Actual pure vacuum, five-dimensional isotropic annihilator L, normalized Witt dual R, LᵀFR=I, RᵀFR=0; each generator identity checked.",
+      "hypotheses_uk": "Справжній чистий вакуум, п’ятивимірний ізотропний анулятор L, нормований дуальний репер R; LᵀFR=I, RᵀFR=0; перевірені всі генератори.",
+      "proof": "If Tρ(g_j)=σ(g_j)T for every generator, repeatedly substitute to get Tρ(g_i…g_k)=σ(g_i…g_k)T. Linear extension proves the identity for the generated algebra. Rank sixteen in each parity block makes the relevant maps isomorphisms. The source code constructs T from ordered creation monomials, rather than selecting an arbitrary equal-dimensional map. Opposite grades use the bilinear trace dual, not an antilinear κ.",
+      "proof_uk": "Із Tρ(g_j)=σ(g_j)T для кожного генератора послідовна підстановка дає рівність для будь-якого добутку генераторів. Лінійність поширює її на породжену алгебру. Ранг 16 кожного парнісного блока робить відповідні відображення ізоморфізмами. Код будує T з упорядкованих мономів народження, а не вибирає довільну матрицю тієї самої розмірності. Протилежні градації спарюються білінійним слідовим дуалом, не κ.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7"
+      ],
+      "source_class": "Session110JordanBridge",
+      "source_method": "construct",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java",
+      "source_lines": [
+        29,
+        30
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java#L29-L30",
+      "registered_operation_references": [
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java",
+          "line": 12,
+          "text": "public final Algebra<Session110JordanBridge.Result> jordanBridges;public final Algebra<Session110Graded.Request> gradedInputs;public final Algebra<Session110Graded.Result> graded;"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java",
+          "line": 26,
+          "text": "jordanBridges=owner.carrier(\"NativeJordanCliffordS110\",Session110JordanBridge.Result.class,\"Actual bi-Cayley Clifford/Fock and trace-dual opposite carrier\",x->x!=null&&x.valid());"
+        },
+        {
+          "file": "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java",
+          "line": 34,
+          "text": "owner.unary(\"native-jordan-clifford-s110\",polarizations,jordanBridges,true,Session110JordanBridge::construct);"
+        }
+      ],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [
+        "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session111CompletionTest.java",
+        "groupimp/src/test/java/mathematics/jordan/Session110ContinuationTest.java"
+      ],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "Vacuum, determinant and frame choices are retained; no global physical field functor is inferred.",
+      "physical_interpretation_and_limits": "Vacuum, determinant and frame choices are retained; no global physical field functor is inferred.",
+      "limitations_uk": "Вакуумні, детермінантні й реперні вибори збережено; глобальний фізичний функтор не випливає.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement D.1",
+      "supplement_locator": "D.1"
+    },
+    {
+      "id": "J08",
+      "title": "Fibre-pair coefficient criterion",
+      "title_uk": "Коефіцієнтний критерій пари шарів",
+      "classification": [
+        "GENERAL_PROVED",
+        "CONDITIONAL_PROVED"
+      ],
+      "statement": "For pointwise triple sections, a base pair map (A,B) preserves the product iff A_xv B_xw A_xu=δ_v=w=u A_xv (and the opposite-sign condition), provided the triple is nonzero.",
+      "statement_uk": "Для поточкових потрійних перерізів відображення бази (A,B) зберігає добуток тоді й лише тоді, коли A_xv B_xw A_xu=δ_v=w=u A_xv та виконується умова протилежного знака, за ненульового потрійного добутку.",
+      "hypotheses": "A,B act only on base coefficients, with identity on the fixed nonzero fibre pair.",
+      "hypotheses_uk": "A,B діють лише на коефіцієнти бази, тотожно на фіксованій ненульовій парі шару.",
+      "proof": "Choose three sections supported separately at v,w,u. The triple after mapping has coefficient A_xv B_xw A_xu multiplying their fibre triple. Mapping the original pointwise triple gives zero unless all three vertices coincide, then coefficient A_xv. This proves necessity by choosing a nonzero fibre triple. Expand arbitrary sections to obtain sufficiency. Thus permutation and restriction maps can pass, but unnormalized averaging or a multi-link sum generally cannot.",
+      "proof_uk": "Виберемо три перерізи з носіями у v,w,u. Після відображення коефіцієнт потрійного добутку дорівнює A_xv B_xw A_xu. Відображення початкового поточкового добутку дає нуль, якщо вершини різні, і A_xv при збігу. Ненульовий добуток шару доводить необхідність; розклад довільних перерізів — достатність. Перестановки та звуження можуть пройти, а усереднення чи суми ребер — загалом ні.",
+      "field": "Q or K=Q(i), extended only as specified in statement; positivity in the indicated real embedding",
+      "paths": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "source_class": "Session69CausalJordanPaths",
+      "source_method": "homomorphismDefects",
+      "source_file": "groupimp/src/main/java/mathematics/jordan/Session69CausalJordanPaths.java",
+      "source_lines": [
+        24,
+        49
+      ],
+      "source_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "source_url": "https://github.com/rakovpublic/algebraphysicsflows/blob/b5a6450dc4cd123c876fe92e3cc0b2163e0c4711/groupimp/src/main/java/mathematics/jordan/Session69CausalJordanPaths.java#L24-L49",
+      "registered_operation_references": [],
+      "typed_graph": "Use the actual owning Session*TypedGraph when indexed; no per-theorem graph node certificate independently established in this edition. Direct calls and owner registries are source-indexed.",
+      "native_export": "See evidence manifest for S122; no independent native export claimed for other records unless stated.",
+      "tests": [],
+      "independent_verifier": "tools/session122/independent122*.py for T13–T22; proof text otherwise. Java tests NOT_RERUN_TOOL_UNAVAILABLE.",
+      "terminal_status": "Scoped mathematical result; does not close physical terminal",
+      "counterexamples_or_rejections": "No arbitrary causal propagator or averaging map is a Jordan-pair morphism.",
+      "physical_interpretation_and_limits": "No arbitrary causal propagator or averaging map is a Jordan-pair morphism.",
+      "limitations_uk": "Довільний причинний пропагатор чи усереднення не є автоматично морфізмом пари.",
+      "article_locator": "Main §§6–9, 23–35; specific reconstruction in supplement E.1",
+      "supplement_locator": "E.1"
+    }
+  ],
+  "note": "Proofs establish exactly the scoped statement. Some entries are definitions/conditional consequences, not universal identity certificates.",
+  "publication_author": "Rakovskyi Dmytro"
+}

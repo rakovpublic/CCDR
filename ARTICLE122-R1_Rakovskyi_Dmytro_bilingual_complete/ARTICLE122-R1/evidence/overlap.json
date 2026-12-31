@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "scope": "Specified equipped finite source certificates only; no physical source/family/chirality/gauge/global adoption",
+  "export_sha256": "24a34314895ec990a8ef3e0bc7b4bb43dc49af870d7ff9d50dad58800e18e38f",
+  "counts": {
+    "assertions": 585,
+    "matrix_equalities": 287,
+    "matrix_entries": 25760
+  },
+  "cases": [
+    {
+      "label": "nonlocal_two_absolute_eigenvalues",
+      "dimension": 8,
+      "index": "0",
+      "zero_modes": 0,
+      "nonselfadjoint_operator": true
+    },
+    {
+      "label": "different_valid_certificate_same_operator",
+      "dimension": 8,
+      "index": "0",
+      "zero_modes": 0,
+      "nonselfadjoint_operator": true
+    },
+    {
+      "label": "frame_parent",
+      "dimension": 8,
+      "index": "0",
+      "zero_modes": 0,
+      "nonselfadjoint_operator": true
+    },
+    {
+      "label": "nonunitary_complex_frame",
+      "dimension": 8,
+      "index": "0",
+      "zero_modes": 0,
+      "nonselfadjoint_operator": true
+    },
+    {
+      "label": "composed_nonunitary_frames",
+      "dimension": 8,
+      "index": "0",
+      "zero_modes": 0,
+      "nonselfadjoint_operator": true
+    },
+    {
+      "label": "index_control_0",
+      "dimension": 8,
+      "index": "0",
+      "zero_modes": 0,
+      "nonselfadjoint_operator": false
+    },
+    {
+      "label": "index_control_1",
+      "dimension": 8,
+      "index": "2",
+      "zero_modes": 2,
+      "nonselfadjoint_operator": false
+    },
+    {
+      "label": "index_control_2",
+      "dimension": 8,
+      "index": "4",
+      "zero_modes": 4,
+      "nonselfadjoint_operator": false
+    },
+    {
+      "label": "finite_graded_anomaly_parent",
+      "dimension": 8,
+      "index": "8",
+      "zero_modes": 8,
+      "nonselfadjoint_operator": false
+    },
+    {
+      "label": "local_frame_orbit_parent",
+      "dimension": 8,
+      "index": "4",
+      "zero_modes": 4,
+      "nonselfadjoint_operator": false
+    },
+    {
+      "label": "local_frame_orbit_changed_operator",
+      "dimension": 8,
+      "index": "4",
+      "zero_modes": 4,
+      "nonselfadjoint_operator": false
+    }
+  ],
+  "utc": "2026-12-29T11:53:50.023758+00:00"
+}

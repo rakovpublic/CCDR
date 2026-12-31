@@ -1,0 +1,271 @@
+{
+  "status": "PASS",
+  "scope": "actual finite native configuration, phase and source Hom representation; no physical gauge/background/phase adoption",
+  "export_sha256": "1ed18fe55e75021e6bc86155c8842af22b1d7a7ff18c286438cf7c470348a042",
+  "positive_counts": {
+    "assertions": 34764,
+    "matrix_equalities": 1781,
+    "matrix_entries": 74111
+  },
+  "configurations": [
+    {
+      "complex": 0,
+      "source_id": "CX-LINE4",
+      "seed_rank": 2,
+      "ray_dimension": 12,
+      "point_dimension": 11,
+      "span_dimension": 15,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 11
+    },
+    {
+      "complex": 1,
+      "source_id": "CX-PLANE",
+      "seed_rank": 3,
+      "ray_dimension": 5,
+      "point_dimension": 4,
+      "span_dimension": 13,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 2,
+      "derived_dimension": 3
+    },
+    {
+      "complex": 2,
+      "source_id": "CX-TWOLINE",
+      "seed_rank": 3,
+      "ray_dimension": 7,
+      "point_dimension": 6,
+      "span_dimension": 9,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 6
+    },
+    {
+      "complex": 3,
+      "source_id": "CX-C4",
+      "seed_rank": 4,
+      "ray_dimension": 7,
+      "point_dimension": 6,
+      "span_dimension": 13,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 6
+    },
+    {
+      "complex": 4,
+      "source_id": "CX-C6",
+      "seed_rank": 6,
+      "ray_dimension": 4,
+      "point_dimension": 3,
+      "span_dimension": 15,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 3
+    },
+    {
+      "complex": 5,
+      "source_id": "CX-C4-REF",
+      "seed_rank": 4,
+      "ray_dimension": 7,
+      "point_dimension": 6,
+      "span_dimension": 13,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 6
+    },
+    {
+      "complex": 6,
+      "source_id": "CX-LINE4-REF",
+      "seed_rank": 2,
+      "ray_dimension": 12,
+      "point_dimension": 11,
+      "span_dimension": 15,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 11
+    },
+    {
+      "complex": 7,
+      "source_id": "CX-PL",
+      "seed_rank": 4,
+      "ray_dimension": 2,
+      "point_dimension": 1,
+      "span_dimension": 17,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 2,
+      "derived_dimension": 0
+    },
+    {
+      "complex": 8,
+      "source_id": "CX-2CH",
+      "seed_rank": 5,
+      "ray_dimension": 4,
+      "point_dimension": 3,
+      "span_dimension": 9,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 3
+    },
+    {
+      "complex": 9,
+      "source_id": "CX-MIX",
+      "seed_rank": 4,
+      "ray_dimension": 4,
+      "point_dimension": 3,
+      "span_dimension": 9,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 3
+    },
+    {
+      "complex": 10,
+      "source_id": "CX86-2COMP",
+      "seed_rank": 4,
+      "ray_dimension": 1,
+      "point_dimension": 0,
+      "span_dimension": 3,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 0
+    },
+    {
+      "complex": 11,
+      "source_id": "CX86-PROP",
+      "seed_rank": 3,
+      "ray_dimension": 7,
+      "point_dimension": 6,
+      "span_dimension": 9,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 6
+    },
+    {
+      "complex": 12,
+      "source_id": "CX86-TRI",
+      "seed_rank": 2,
+      "ray_dimension": 12,
+      "point_dimension": 11,
+      "span_dimension": 15,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 11
+    },
+    {
+      "complex": 13,
+      "source_id": "CX86-PROP-REF",
+      "seed_rank": 3,
+      "ray_dimension": 7,
+      "point_dimension": 6,
+      "span_dimension": 9,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 6
+    },
+    {
+      "complex": 14,
+      "source_id": "CX86-PLANE3",
+      "seed_rank": 4,
+      "ray_dimension": 4,
+      "point_dimension": 3,
+      "span_dimension": 19,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 3
+    },
+    {
+      "complex": 15,
+      "source_id": "CX86-PENCIL",
+      "seed_rank": 5,
+      "ray_dimension": 1,
+      "point_dimension": 0,
+      "span_dimension": 25,
+      "phase_rank": 1,
+      "gram_components": 1,
+      "center_dimension": 1,
+      "derived_dimension": 0
+    }
+  ],
+  "edge_comparisons": [
+    {
+      "complex": 0,
+      "edge": [
+        0,
+        1
+      ],
+      "raw": 12,
+      "orthogonal": 13,
+      "marked": 12,
+      "intersection": 11,
+      "raw_center_moment": "7/48",
+      "marked_center_moment": "19/120"
+    },
+    {
+      "complex": 8,
+      "edge": [
+        0,
+        4
+      ],
+      "raw": 13,
+      "orthogonal": 13,
+      "marked": 12,
+      "intersection": 12,
+      "raw_center_moment": null,
+      "marked_center_moment": "19/120"
+    },
+    {
+      "complex": 0,
+      "edge": [
+        0,
+        1
+      ],
+      "raw": 12,
+      "orthogonal": 13,
+      "marked": 12,
+      "intersection": 11,
+      "raw_center_moment": "7/48",
+      "marked_center_moment": "19/120"
+    },
+    {
+      "complex": 0,
+      "edge": [
+        1,
+        0
+      ],
+      "raw": 12,
+      "orthogonal": 13,
+      "marked": 12,
+      "intersection": 11,
+      "raw_center_moment": "7/48",
+      "marked_center_moment": "19/120"
+    }
+  ],
+  "native_arrows": 2,
+  "corruption_controls_rejected": [
+    "corrupt_labels",
+    "corrupt_native_projectors",
+    "corrupt_phases",
+    "corrupt_module_trace",
+    "corrupt_probe_actions",
+    "marked_equals_raw_same_dimension",
+    "forged_equal_central_representation_moment",
+    "wrong_native_seed_arrow",
+    "wrong_native_lie_arrow"
+  ],
+  "utc": "2026-12-29T12:05:17.652773+00:00"
+}

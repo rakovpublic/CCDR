@@ -1,0 +1,530 @@
+{
+  "schema": "ARTICLE122_DELIVERY_RECEIPT_V1",
+  "created_utc": "2026-12-29T13:04:37.103894+00:00",
+  "source_head": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+  "source_parent": "d1dd91b36927ae159f0ba1cca4fdd12b22aef04c",
+  "article_branch": "article/ccdr-nine-path-jordan-derivation",
+  "article_commit": "c4b0edc6aaebd80def3ae3faae896395692f59ae",
+  "article_tree": "e7aa6082b8ad63926f77dcaf9e763b88bf0207f2",
+  "article_parent": "f080d0949029bb1cc84462ec4fb4940c71104aea",
+  "article_source_base": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+  "article_commits": [
+    "837edb8c776bfbdf655d9003ee46e287a8720380",
+    "f080d0949029bb1cc84462ec4fb4940c71104aea",
+    "c4b0edc6aaebd80def3ae3faae896395692f59ae"
+  ],
+  "article_worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/article122",
+  "committed_prefix": "docs/articles/ARTICLE122-R1/",
+  "committed_files": 66,
+  "changed_paths_from_research_source": [
+    "docs/articles/ARTICLE122-R1/ARTICLE_VERIFICATION_REPORT.md",
+    "docs/articles/ARTICLE122-R1/BIBLIOGRAPHY.bib",
+    "docs/articles/ARTICLE122-R1/CODE_MATHEMATICS_CATALOGUE.json",
+    "docs/articles/ARTICLE122-R1/CODE_MATHEMATICS_CATALOGUE.md",
+    "docs/articles/ARTICLE122-R1/JORDAN_FOUNDATION_THEOREM_REGISTER.json",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE.docx",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE.html",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE.md",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE.pdf",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE.tex",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE_UK.docx",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE_UK.html",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE_UK.md",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE_UK.pdf",
+    "docs/articles/ARTICLE122-R1/MAIN_ARTICLE_UK.tex",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT.docx",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT.html",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT.md",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT.pdf",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT.tex",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT_UK.docx",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT_UK.html",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT_UK.md",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT_UK.pdf",
+    "docs/articles/ARTICLE122-R1/MATHEMATICAL_SUPPLEMENT_UK.tex",
+    "docs/articles/ARTICLE122-R1/NINE_PATH_COMPARISON.md",
+    "docs/articles/ARTICLE122-R1/PATH_DOSSIERS.json",
+    "docs/articles/ARTICLE122-R1/PROVENANCE_MATRIX.csv",
+    "docs/articles/ARTICLE122-R1/README.md",
+    "docs/articles/ARTICLE122-R1/REPRODUCTION.md",
+    "docs/articles/ARTICLE122-R1/SOURCE_MANIFEST.json",
+    "docs/articles/ARTICLE122-R1/SYMBOL_GLOSSARY.md",
+    "docs/articles/ARTICLE122-R1/THEOREM_REGISTER.json",
+    "docs/articles/ARTICLE122-R1/UNRESOLVED_OBLIGATIONS.md",
+    "docs/articles/ARTICLE122-R1/evidence/AUTHORSHIP_UPDATE_CHECK.json",
+    "docs/articles/ARTICLE122-R1/evidence/FINAL_PACKAGE_CHECK.json",
+    "docs/articles/ARTICLE122-R1/evidence/HISTORICAL_JAVA_SUMMARY.json",
+    "docs/articles/ARTICLE122-R1/evidence/HTML_MATHML_VALIDATION.json",
+    "docs/articles/ARTICLE122-R1/evidence/S122_CONNECTIONS.json",
+    "docs/articles/ARTICLE122-R1/evidence/S122_NATIVE_ISOTROPY.json",
+    "docs/articles/ARTICLE122-R1/evidence/S122_OVERLAPS.json",
+    "docs/articles/ARTICLE122-R1/evidence/committed-history-c1.json",
+    "docs/articles/ARTICLE122-R1/evidence/committed-history-c2.json",
+    "docs/articles/ARTICLE122-R1/evidence/committed-history-main.json",
+    "docs/articles/ARTICLE122-R1/evidence/connection-adversarial.json",
+    "docs/articles/ARTICLE122-R1/evidence/connection.json",
+    "docs/articles/ARTICLE122-R1/evidence/conversion.json",
+    "docs/articles/ARTICLE122-R1/evidence/document-validation.json",
+    "docs/articles/ARTICLE122-R1/evidence/isotropy.json",
+    "docs/articles/ARTICLE122-R1/evidence/overlap-adversarial.json",
+    "docs/articles/ARTICLE122-R1/evidence/overlap.json",
+    "docs/articles/ARTICLE122-R1/evidence/pdf-metadata.json",
+    "docs/articles/ARTICLE122-R1/figures/jordan_chain.png",
+    "docs/articles/ARTICLE122-R1/figures/jordan_chain.svg",
+    "docs/articles/ARTICLE122-R1/figures/nine_path_dependencies.png",
+    "docs/articles/ARTICLE122-R1/figures/nine_path_dependencies.svg",
+    "docs/articles/ARTICLE122-R1/figures/nine_path_matrix.png",
+    "docs/articles/ARTICLE122-R1/figures/nine_path_matrix.svg",
+    "docs/articles/ARTICLE122-R1/figures/source_to_module.png",
+    "docs/articles/ARTICLE122-R1/figures/source_to_module.svg",
+    "docs/articles/ARTICLE122-R1/reproduction/adversarial122.py",
+    "docs/articles/ARTICLE122-R1/reproduction/article.css",
+    "docs/articles/ARTICLE122-R1/reproduction/independent122.py",
+    "docs/articles/ARTICLE122-R1/reproduction/independent122_c1.py",
+    "docs/articles/ARTICLE122-R1/reproduction/independent122_c2.py",
+    "docs/articles/ARTICLE122-R1/reproduction/reference-styles.cjs"
+  ],
+  "production_groupimp_tree_unchanged": true,
+  "all_changed_paths_article_only": true,
+  "article_source_view_status_before_commit": "CLEAN after zero-byte owned-checkout-artifact restoration; details in SOURCE_MANIFEST.json",
+  "article_source_view_final_status": {
+    "status": "OBJECT_COMMIT_VERIFIED; MATERIALIZED_SOURCE_VIEW_NOT_RESCANNED",
+    "note": "Temporary-index commit; no production/source files changed. Git object trees verify production isolation."
+  },
+  "unrelated_worktree_status": "NOT_CERTIFIED; scan timed out; not used for article source",
+  "operational_interruption": "Initial article commit completed before tool interruption; recovered by reading the commit object. A follow-up commit excludes an accidental editor lock. Final object tree and each deliverable blob reverified.",
+  "remote_push": "NOT_ATTEMPTED",
+  "fresh_validation": {
+    "status": "PASS",
+    "json_files_parsed": 22,
+    "csv_rows": 30,
+    "paths": 9,
+    "historical_gate_rows_each": 6,
+    "main_test_source_hashes_rechecked": 1634,
+    "source_paths_unchanged": true,
+    "scope": "Structural/package/hash check, not a complete semantic proof audit"
+  },
+  "json_files_parsed_before_receipt": 22,
+  "pdf_pages": {
+    "MAIN_ARTICLE.pdf": 37,
+    "MAIN_ARTICLE_UK.pdf": 38,
+    "MATHEMATICAL_SUPPLEMENT.pdf": 172,
+    "MATHEMATICAL_SUPPLEMENT_UK.pdf": 173
+  },
+  "output_files": [
+    {
+      "path": "ARTICLE_VERIFICATION_REPORT.md",
+      "sha256": "34bea99e7eaa04338511e5c9e1c2773c9f3db1a5d995d98116b6bec356c0cd9d",
+      "bytes": 11105,
+      "git_blob": "9eedb98e38a0160bc11a555ce536128ede350173"
+    },
+    {
+      "path": "BIBLIOGRAPHY.bib",
+      "sha256": "d50c96863cb64e3cab5bedafdf5479919ee1acdaddc23b110d307f9dc03d791e",
+      "bytes": 1932,
+      "git_blob": "adf88ac07509741e9a52c6dfc1b0312acc83659a"
+    },
+    {
+      "path": "CODE_MATHEMATICS_CATALOGUE.json",
+      "sha256": "5b8d04a727baad79941d82dc5869052853bba2c5002d83316a35a81506f107e1",
+      "bytes": 2686653,
+      "git_blob": "a65fbd4418fe6e91c3268c85307f69f1ff80003c"
+    },
+    {
+      "path": "CODE_MATHEMATICS_CATALOGUE.md",
+      "sha256": "b9c67b8720eaabed6927309d89436c2549b173a5dad51faffcfcc3c74d6f06fe",
+      "bytes": 406701,
+      "git_blob": "27e883e42c08278a86f17172211a12a32218a3e9"
+    },
+    {
+      "path": "JORDAN_FOUNDATION_THEOREM_REGISTER.json",
+      "sha256": "b1c0fda1a7dd26a297ad5d082018c93d074f6a34b4a5c0e1673b2b2eda16bd74",
+      "bytes": 50459,
+      "git_blob": "d60b43057abf53f0bcd295cabad1d38601a829aa"
+    },
+    {
+      "path": "MAIN_ARTICLE.docx",
+      "sha256": "83460eb608651ade7202ac46be3221c3b60146c8e42abb51f35ae2bfa7f2fda9",
+      "bytes": 427944,
+      "git_blob": "bcb5adef80dfabdd08e0a8583fdeb42cbda57ffa"
+    },
+    {
+      "path": "MAIN_ARTICLE.html",
+      "sha256": "6988cad4303f98c5d7cbfa737afb2ec87f7744c4aeac47c2df6947e5699fc035",
+      "bytes": 727516,
+      "git_blob": "b22120bb0afbe343b4bf48636e45f95a8c294b63"
+    },
+    {
+      "path": "MAIN_ARTICLE.md",
+      "sha256": "635fa0b47ec60913fce48bc62bd6e2457d18afcf3d022692c8d7346e88270aec",
+      "bytes": 83375,
+      "git_blob": "24eadb1208ba725aac15975375da999b1e6968e5"
+    },
+    {
+      "path": "MAIN_ARTICLE.pdf",
+      "sha256": "c9650977d261a7ded08ca4d15ab9521fe4b0ce1fe38b686cf4994fab27783bd1",
+      "bytes": 1303046,
+      "git_blob": "904518dfd4461273fb38b146232fcbc2567e69e3"
+    },
+    {
+      "path": "MAIN_ARTICLE.tex",
+      "sha256": "ee2e2aaff9d8339a4e3bb0753deb81bc00472a624a764ee8678a9da26a883e43",
+      "bytes": 96672,
+      "git_blob": "1d558d73b6af8e2f96c5e93cec10929be1dc44a7"
+    },
+    {
+      "path": "MAIN_ARTICLE_UK.docx",
+      "sha256": "e0b5ef00f1f6839d59c97595c42b6ad63c0bd332f53977c5e009304dd22300ae",
+      "bytes": 432227,
+      "git_blob": "91ad63a2221468b9aed0003dac7b1574330616f9"
+    },
+    {
+      "path": "MAIN_ARTICLE_UK.html",
+      "sha256": "e2de1a02733cccc42af823fd18e518660e40247e31940051d6338dd936c77251",
+      "bytes": 761065,
+      "git_blob": "ebf73ce0a9fdc89a3ac7b1996421ae68020c73fd"
+    },
+    {
+      "path": "MAIN_ARTICLE_UK.md",
+      "sha256": "f3964f58104eda849001778c8a34874d05b803945fbb5d1d247d1009342c1b4e",
+      "bytes": 112440,
+      "git_blob": "2793282f46eb71bd7f71581d14c6bfa042caa73d"
+    },
+    {
+      "path": "MAIN_ARTICLE_UK.pdf",
+      "sha256": "8fdd49a163402aea3b01990d27c7eebd3fceded9fcb4b23126fcf78a7ed96507",
+      "bytes": 1332705,
+      "git_blob": "8dcd96efa084181bc225ea90377fa93054cc0898"
+    },
+    {
+      "path": "MAIN_ARTICLE_UK.tex",
+      "sha256": "4078891c0f42be0775e39d68778ac94d23f6dbf9789b379e3c9cfb0bd7e83f25",
+      "bytes": 130666,
+      "git_blob": "4a94222faf9b58d971526bb68daee18efb8e7177"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT.docx",
+      "sha256": "29a8de1edd9988dca30278124aa48d7bed354a53e74bf0a8bbd7c1ba538762be",
+      "bytes": 114018,
+      "git_blob": "4c328c5cdedad3f1de85c2a3894b7f0575d7e35a"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT.html",
+      "sha256": "d1ce3abf9f6c935cdcb8fb5586ea9c98e9836e0a635ff0bf83047b95cb526b9c",
+      "bytes": 481818,
+      "git_blob": "4d88eb53cd96346535ea4852eea65b47febf6f58"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT.md",
+      "sha256": "cd05321f2e4cff71a667bed259ee9267c29b4c7d456825a20aa3758bcafbf0cf",
+      "bytes": 397075,
+      "git_blob": "64e40cc32dd5458df734a13a53e9135ebc2b19d4"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT.pdf",
+      "sha256": "0bad73470fdcd2e8807a0c05b499caca5fbfa3a67b304c65bc72d8c21dd1c1e5",
+      "bytes": 2318731,
+      "git_blob": "19ca20c75cdf3781563b3ecee248fba7a34bddc6"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT.tex",
+      "sha256": "0fe1ac521bfa90164fd1bedd3c5407a7753632cdbdd2bc96ac03e156f5ea2fe9",
+      "bytes": 469830,
+      "git_blob": "fa1321c6ec89e16cbe494458793cfb89112c7c02"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT_UK.docx",
+      "sha256": "edd07497e467ed9f4b8e8d9f72af05fea1075a2673037448771cad7bc166b7d7",
+      "bytes": 117798,
+      "git_blob": "e15cfeb6cfb64b0180ad734993b18b4eadab8e63"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT_UK.html",
+      "sha256": "5ad60fffe5599bfbc79771d9fc0debdae828f619699f2aa6a32a3e21670f549c",
+      "bytes": 519365,
+      "git_blob": "58eabc302c909bfd96aba43c678d6d519ce91f1e"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT_UK.md",
+      "sha256": "1de50885970c8eb01b118f8cef49c29b6d9b77905d9f1af1e7aae6c04fd19490",
+      "bytes": 427788,
+      "git_blob": "dc19b91bdb99329107d9cadf2420d81a017ebd56"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT_UK.pdf",
+      "sha256": "1edc9303449be2113c5cceafe0de95df4da69fdb82b09bffd9df82c9863cb6df",
+      "bytes": 2368728,
+      "git_blob": "060307e6b5484d3bf21d1bf3940f9d20675e1698"
+    },
+    {
+      "path": "MATHEMATICAL_SUPPLEMENT_UK.tex",
+      "sha256": "183b55fcd326a0b79a267b29277bfa99e479ed43d187b17737a5f74c949f0dfd",
+      "bytes": 507018,
+      "git_blob": "43119046fe4ff82a55e8ba140dcaf9cf6579c84f"
+    },
+    {
+      "path": "NINE_PATH_COMPARISON.md",
+      "sha256": "7768e9317218e60ca5c5657eab564eb994a199fc5d81f4f38895272ee496cb13",
+      "bytes": 25665,
+      "git_blob": "48b02e8c59d7ec0c09bdd1d4dcabc38e87cba84b"
+    },
+    {
+      "path": "PATH_DOSSIERS.json",
+      "sha256": "f72fd49cb95e5aa16b5558a2d575573fe1ea68ca7725b5e5704b24dbd4886bc1",
+      "bytes": 56647,
+      "git_blob": "20ffbf2b1996c53c3dc7465e10bb72c5bc5a1639"
+    },
+    {
+      "path": "PROVENANCE_MATRIX.csv",
+      "sha256": "8dff510216259523b05f1b80c2419e354837dafe4e933294ec091ccce6e61745",
+      "bytes": 118846,
+      "git_blob": "b75db8a64e8b1bdf0f735ae6bcd906e11ec9b2d7"
+    },
+    {
+      "path": "README.md",
+      "sha256": "775618595c30b6a86a72e7e9af872a48fcdf18e128b58352f61d7d984b355bbc",
+      "bytes": 5795,
+      "git_blob": "901d55d975ac079f741c5e973198b792bdf200f2"
+    },
+    {
+      "path": "REPRODUCTION.md",
+      "sha256": "d625c1b1eaf6a00f99238940fdad8ed8dadee5d7427963ddc5efe5c21652a85f",
+      "bytes": 6655,
+      "git_blob": "35d76efc2c42b506b72813e651bf03457f2775ea"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "51c2168501c769f0e3b17e460bcc5dddced04457a843abe46158297c82690319",
+      "bytes": 556120,
+      "git_blob": "dd3ceeda6c271b476e5f340b91826085bb0754bf"
+    },
+    {
+      "path": "SYMBOL_GLOSSARY.md",
+      "sha256": "d70a2291a55dd8036e74fa21f0686f9626a674f898157c6ce1b14014d6af39f3",
+      "bytes": 3178,
+      "git_blob": "274cbba82c7cb3fdf6aea42d8ed69e389ad4cb06"
+    },
+    {
+      "path": "THEOREM_REGISTER.json",
+      "sha256": "d9240e8de77a260d259b6daaaddd08ff448a9bc9e0d3b396d253cd1162fe0332",
+      "bytes": 207901,
+      "git_blob": "00d89c35d26ee637339e0ad60593ed04c6b09d68"
+    },
+    {
+      "path": "UNRESOLVED_OBLIGATIONS.md",
+      "sha256": "317c0cd0d20f78ee4131959e96165829997a09b3c0a4f6e445b362f7e7da39dc",
+      "bytes": 3309,
+      "git_blob": "7baf31da50528aceac2c25afef22eb30bd8b591e"
+    },
+    {
+      "path": "evidence/AUTHORSHIP_UPDATE_CHECK.json",
+      "sha256": "02c0385379fbe2cedccf96f17916b8466b48cea578cbdbed68fc2e8f03caa3cf",
+      "bytes": 1465,
+      "git_blob": "37bf11e7ed6ac48dd2cb6629ea21ba0920629acb"
+    },
+    {
+      "path": "evidence/FINAL_PACKAGE_CHECK.json",
+      "sha256": "b2782c5a292b1f1370b978329784f885ccac5e32bcda74e0d7a009a5562e5b93",
+      "bytes": 276,
+      "git_blob": "66e4ec30ad4adfd1faa06a10d5aef95ba6b6a5ef"
+    },
+    {
+      "path": "evidence/HISTORICAL_JAVA_SUMMARY.json",
+      "sha256": "130901d371f541dc927f196bd272a7495a8ab546d72dbce199a69bdc396dd06a",
+      "bytes": 12373,
+      "git_blob": "56234fdcce6a17f525df0968c1be526c16c4e305"
+    },
+    {
+      "path": "evidence/HTML_MATHML_VALIDATION.json",
+      "sha256": "1f79e794e1d295749bba092bc37b648b5427cca9067fdb62898097b1d119efc1",
+      "bytes": 605,
+      "git_blob": "acadbef9b0c9ce21dd9db01d2a2b6d1047b8ffaf"
+    },
+    {
+      "path": "evidence/S122_CONNECTIONS.json",
+      "sha256": "717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6",
+      "bytes": 75378,
+      "git_blob": "6e16b248f08c59287f043b31b52ce67a3759495d"
+    },
+    {
+      "path": "evidence/S122_NATIVE_ISOTROPY.json",
+      "sha256": "1ed18fe55e75021e6bc86155c8842af22b1d7a7ff18c286438cf7c470348a042",
+      "bytes": 117614,
+      "git_blob": "300034132fc7feb120a41c9d27e7c36d617b77de"
+    },
+    {
+      "path": "evidence/S122_OVERLAPS.json",
+      "sha256": "24a34314895ec990a8ef3e0bc7b4bb43dc49af870d7ff9d50dad58800e18e38f",
+      "bytes": 34049,
+      "git_blob": "3e54b4664523c8309a68a79cb2470ba0cdcf5c1f"
+    },
+    {
+      "path": "evidence/committed-history-c1.json",
+      "sha256": "de4e86d5ff613c09daecf5876cebcb1832aabb90cb02c50b25f92b31102eb60a",
+      "bytes": 47633,
+      "git_blob": "691b0e37222efbe9c69245a9185b27d36bb4a855"
+    },
+    {
+      "path": "evidence/committed-history-c2.json",
+      "sha256": "aa08fa0dc3af8a019e4face00e0a17e7f95b9d71672afc76b726ea3b2c623d69",
+      "bytes": 59526,
+      "git_blob": "89a0c087adbbfae0f06f361b891ad82499aceb22"
+    },
+    {
+      "path": "evidence/committed-history-main.json",
+      "sha256": "49e58e2220621bce0db2cc8f40a64d0da8679fe5763492943dd9e5aad6a289be",
+      "bytes": 118186,
+      "git_blob": "55810c476da872f81ae6810208d30ab80fa41dad"
+    },
+    {
+      "path": "evidence/connection-adversarial.json",
+      "sha256": "6a599ccd35d2a627663f8e561d3835d4c9b600da752440c5b442c432bbe602b6",
+      "bytes": 577,
+      "git_blob": "448e6ce5a740bdc1b1930bb61d9f5df83861b7a3"
+    },
+    {
+      "path": "evidence/connection.json",
+      "sha256": "ddfb42a641e0720d96064fdbe363d085ba0fb3b33adc8aa2b2ae119b814dd1bf",
+      "bytes": 2388,
+      "git_blob": "2d357d9c9218d8d8854a96c2a7deac9e1c5042e7"
+    },
+    {
+      "path": "evidence/conversion.json",
+      "sha256": "44b6952a69f1d43d9501c625e2c584b002f1d1804ae1231dc09f16fb08211a63",
+      "bytes": 20969,
+      "git_blob": "080d6e56df0ba9c64040c1e21dd17cd9ad893a93"
+    },
+    {
+      "path": "evidence/document-validation.json",
+      "sha256": "827f5020e6239793810b8f330ce0c92949386c3f842330701943030bfc3b7bf5",
+      "bytes": 3290,
+      "git_blob": "ff1bd7d47d009217aced967aeb6894c30efa1e49"
+    },
+    {
+      "path": "evidence/isotropy.json",
+      "sha256": "4e43afbc339f4226b322e9c67474cb47c35d30f55a3821e1f2bc1f52b26f7106",
+      "bytes": 6206,
+      "git_blob": "e2badce79f19541ef23977e2b85e1e02a105d7df"
+    },
+    {
+      "path": "evidence/overlap-adversarial.json",
+      "sha256": "0860d49e910e270ef946cdf3095e945ae77aeec4ae5ed97f508626f875fa0e0b",
+      "bytes": 2384,
+      "git_blob": "d91e9bffe983a21a2a251c52829630a6b0958c7e"
+    },
+    {
+      "path": "evidence/overlap.json",
+      "sha256": "930d59253ca8ffce65599003cbab95a508d28b4863a17a3b33eb9082c007ed68",
+      "bytes": 2154,
+      "git_blob": "8dfde35c5c6f1170ae333b9031e9d11bbbeafee6"
+    },
+    {
+      "path": "evidence/pdf-metadata.json",
+      "sha256": "10ae146e37b90eb1383f101a3adbf9dd35f152042d0d281f403746239a05d956",
+      "bytes": 3654,
+      "git_blob": "e2d42e5372f07158fe0dd6e410ecb09c5249740f"
+    },
+    {
+      "path": "figures/jordan_chain.png",
+      "sha256": "64e3f5f25b943ba969f20fbeed5f71cbc1f04b549fc97256a38af053abe3eb89",
+      "bytes": 125815,
+      "git_blob": "2e392ec18cfd97141b511c659daa203048c00927"
+    },
+    {
+      "path": "figures/jordan_chain.svg",
+      "sha256": "28224b9f4dd8934f75bb03c7eb41e4fc50d640f24f6baadd1888a9f5e0274445",
+      "bytes": 11500,
+      "git_blob": "d2e8606c9b9393f3ea2df2e0490378deffc82d9a"
+    },
+    {
+      "path": "figures/nine_path_dependencies.png",
+      "sha256": "462b31587baed34497db673ebd22c59f00596ff86ecf3b3fa8dacd51be79df93",
+      "bytes": 128304,
+      "git_blob": "b80ec3d5efe035ac109e515eeb8af57909cdeae4"
+    },
+    {
+      "path": "figures/nine_path_dependencies.svg",
+      "sha256": "01c733babfd02b3c8fd1864ca22530c4910be4b0039daeb4001c1515018c7276",
+      "bytes": 11729,
+      "git_blob": "076e7b0d4ed8653478965e1fb8b117c9a1cb2274"
+    },
+    {
+      "path": "figures/nine_path_matrix.png",
+      "sha256": "7a2a529e734c0b3cf7352d82b8a185525a0c1fccca8dc0c476fff0d7a0123f5b",
+      "bytes": 43121,
+      "git_blob": "8e8a83629c0a26d06c67817a4edf3ccf74efc7b9"
+    },
+    {
+      "path": "figures/nine_path_matrix.svg",
+      "sha256": "e13795b126fe211ef85f1f1a52cc7662eb81589a4b94abc10700e50e583bb806",
+      "bytes": 7292,
+      "git_blob": "dfba198581bd0d2d5b379710b6d239e935ffb540"
+    },
+    {
+      "path": "figures/source_to_module.png",
+      "sha256": "4ce8fc2fb903339ef6e5d1e8db1ae566ba1251bdb0d99d77e63dd0c3d2a845fa",
+      "bytes": 126376,
+      "git_blob": "64d08569d9bb36e0a9fe8e33c20f3a8fc36aa06a"
+    },
+    {
+      "path": "figures/source_to_module.svg",
+      "sha256": "607e43c041e8cc17c5dffcd9bf0c3352e715181496af4faa5423440d3945639d",
+      "bytes": 11460,
+      "git_blob": "8279c46e72fc0f5d7981be379f6a3f1a16dfdf77"
+    },
+    {
+      "path": "reproduction/adversarial122.py",
+      "sha256": "3c1a2c515d313b6836104a2c724fb2118a35b7a227a379094f4576027ecc5bbb",
+      "bytes": 1953,
+      "git_blob": "244340c7f2e71236d06e3be15da07ffa9f06bcd3"
+    },
+    {
+      "path": "reproduction/article.css",
+      "sha256": "f26d4206d522d78b6b38bca5283eed93af60266213d98b7f115391e1171af288",
+      "bytes": 2109,
+      "git_blob": "1ed324888f88e69d61561df9549088f8087c5a43"
+    },
+    {
+      "path": "reproduction/independent122.py",
+      "sha256": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+      "bytes": 5492,
+      "git_blob": "d54ee484664bda2110df1aebe806467654eb5310"
+    },
+    {
+      "path": "reproduction/independent122_c1.py",
+      "sha256": "bdff14fc60e9b6c256dfa9966dedbab91c956af6e5a881f422d78a9845abb880",
+      "bytes": 11645,
+      "git_blob": "eb28b1424470e9c65313b4d8ffbd3121d799cba7"
+    },
+    {
+      "path": "reproduction/independent122_c2.py",
+      "sha256": "0c48ebb08a7d92fab56b801e9e087798159460e7c756dfa2f74e87e8c6df53e6",
+      "bytes": 13084,
+      "git_blob": "6777a648f29351f5e4819c7640c3804c32eafcec"
+    },
+    {
+      "path": "reproduction/reference-styles.cjs",
+      "sha256": "e518a191443b17e6dc36e9e364e42cf691de7166dfe9deb84d2b702b17829e60",
+      "bytes": 2757,
+      "git_blob": "ebadba91ad3d3828bec19d853e347e48bdd1ff39"
+    }
+  ],
+  "self_reference_policy": "External post-commit receipt is included in the ZIP, but is not in the article commit; its own hash and the ZIP hash are excluded to avoid circular references.",
+  "scope": "Substantial bilingual reconstruction; exhaustive semantic reconstruction not certified; physical SM unresolved; TeX/Maven/CI/Lean/Java8 not run.",
+  "article_source_view_final_git_status": {
+    "status": "NOT_COMPLETED_RESOURCE_LIMIT",
+    "scope": "No final cleanliness claim; committed tree and blobs verified."
+  },
+  "publication_author": "Rakovskyi Dmytro",
+  "authorship_revision": {
+    "requested_author": "Rakovskyi Dmytro",
+    "scope": "All main/supplement publication formats, their visible bylines and metadata, bibliography and companion publication catalogues. Native source exports and historical evidence unchanged.",
+    "validation": "evidence/AUTHORSHIP_UPDATE_CHECK.json",
+    "mathematical_content_changed": false
+  },
+  "archive": {
+    "filename": "ARTICLE122-R1_Rakovskyi_Dmytro_bilingual_complete.zip",
+    "method": "git archive of final article subtree, with external delivery receipt added",
+    "includes": "All committed article deliverables plus DELIVERY_RECEIPT.json; excludes itself, Git internals and transient editor locks"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "counts": {
+    "assertions": 1442,
+    "matrix_equalities": 967,
+    "matrix_entries": 19232
+  },
+  "connections": [
+    {
+      "label": "flat_noncommuting",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 2,
+      "endomorphism_dimension": 4,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "one_fixed_direction",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 1,
+      "endomorphism_dimension": 2,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "no_fixed_vector_central_holonomy",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 0,
+      "endomorphism_dimension": 4,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "complex_link_real_defect",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 1,
+      "endomorphism_dimension": 2,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "frame_parent",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 1,
+      "endomorphism_dimension": 2,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "nonunitary_frame",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 1,
+      "endomorphism_dimension": 2,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "weight_parent",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 1,
+      "endomorphism_dimension": 2,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "changed_positive_weights",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 1,
+      "endomorphism_dimension": 2,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "assembled_overlap_parent",
+      "dimension": 8,
+      "components": 1,
+      "parallel_dimension": 2,
+      "endomorphism_dimension": 4,
+      "noncommuting_L_Q": true
+    },
+    {
+      "label": "disconnected_actual_source",
+      "dimension": 8,
+      "components": 2,
+      "parallel_dimension": 4,
+      "endomorphism_dimension": 8,
+      "noncommuting_L_Q": true
+    }
+  ],
+  "overlap_cases": 1,
+  "scope": "Structural finite source-edge/equipped holonomy and same-parent overlap only; no native link, family or physical SM selection",
+  "export_sha256": "717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6",
+  "utc": "2026-12-29T11:53:53.466186+00:00"
+}

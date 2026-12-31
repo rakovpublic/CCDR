@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "scope": "Independent corrupted finite-input/export rejection, not physical source certification",
+  "export_sha256": "24a34314895ec990a8ef3e0bc7b4bb43dc49af870d7ff9d50dad58800e18e38f",
+  "rejected_controls": 14,
+  "controls": [
+    {
+      "control": "corrupted_H",
+      "rejected": true,
+      "failed_mathematical_check": "Wilson kernel from actual input, not exported H as premise"
+    },
+    {
+      "control": "corrupted_epsilon",
+      "rejected": true,
+      "failed_mathematical_check": "uniquely certified sign"
+    },
+    {
+      "control": "corrupted_D",
+      "rejected": true,
+      "failed_mathematical_check": "overlap operator from actual source input"
+    },
+    {
+      "control": "corrupted_modified_gamma",
+      "rejected": true,
+      "failed_mathematical_check": "derived modified grading"
+    },
+    {
+      "control": "corrupted_raw_B",
+      "rejected": true,
+      "failed_mathematical_check": "raw coefficient M dagger G D"
+    },
+    {
+      "control": "corrupted_odd_hessian",
+      "rejected": true,
+      "failed_mathematical_check": "actual full Grassmann Hessian"
+    },
+    {
+      "control": "corrupted_spectral_square",
+      "rejected": true,
+      "failed_mathematical_check": "positive spectral square"
+    },
+    {
+      "control": "corrupted_spectral_double",
+      "rejected": true,
+      "failed_mathematical_check": "auxiliary self-adjoint spectral construction"
+    },
+    {
+      "control": "nonpositive_actual_pairing",
+      "rejected": true,
+      "failed_mathematical_check": "independent strictly positive LDL pivot"
+    },
+    {
+      "control": "corrupted_actual_Wilson_input",
+      "rejected": true,
+      "failed_mathematical_check": "Wilson kernel from actual input, not exported H as premise"
+    },
+    {
+      "control": "wrong_sign_certificate",
+      "rejected": true,
+      "failed_mathematical_check": "independent strictly positive LDL pivot"
+    },
+    {
+      "control": "false_index",
+      "rejected": true,
+      "failed_mathematical_check": "independent index"
+    },
+    {
+      "control": "false_zero_dimension",
+      "rejected": true,
+      "failed_mathematical_check": "independent kernel dimension, not species count"
+    },
+    {
+      "control": "incomplete_zero_basis",
+      "rejected": true,
+      "failed_mathematical_check": "complete independent kernel basis"
+    }
+  ]
+}

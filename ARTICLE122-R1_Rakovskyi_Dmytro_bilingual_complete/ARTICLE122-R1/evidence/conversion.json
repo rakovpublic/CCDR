@@ -1,0 +1,338 @@
+[
+  {
+    "file": "MAIN_ARTICLE.docx",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.docx",
+      "--reference-doc=/tmp/article122-reference.docx"
+    ],
+    "returncode": 0,
+    "seconds": 1.6,
+    "stderr": ""
+  },
+  {
+    "file": "MAIN_ARTICLE.tex",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.tex",
+      "--pdf-engine=xelatex",
+      "-V",
+      "documentclass=article",
+      "-V",
+      "fontsize=12pt",
+      "-V",
+      "geometry:margin=25mm",
+      "-V",
+      "mainfont=DejaVu Serif",
+      "-V",
+      "sansfont=DejaVu Sans",
+      "-V",
+      "monofont=DejaVu Sans Mono",
+      "-V",
+      "colorlinks=true"
+    ],
+    "returncode": 0,
+    "seconds": 1.33,
+    "stderr": ""
+  },
+  {
+    "file": "MAIN_ARTICLE.html",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.html",
+      "--mathml",
+      "--embed-resources",
+      "--css=/tmp/article122.css",
+      "-M",
+      "toc-title=Contents"
+    ],
+    "returncode": 0,
+    "seconds": 1.8,
+    "stderr": ""
+  },
+  {
+    "file": "MAIN_ARTICLE.pdf",
+    "renderer": "Chromium native MathML",
+    "command": [
+      "/home/sprite/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+      "--no-sandbox",
+      "--disable-gpu",
+      "--no-pdf-header-footer",
+      "--print-to-pdf=/home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.pdf",
+      "file:///home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1%20bilingual%20deliverables%20-%20Jordan-nine-path%20CCDR%20article/MAIN_ARTICLE.html"
+    ],
+    "returncode": 0,
+    "seconds": 11.26,
+    "stderr": "[1229/130048.116039:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130048.119828:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130048.132093:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130048.133805:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130048.141107:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130048.141123:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop\n[1229/130048.141133:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130048.141142:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130048.163980:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices\n[1229/130048.264040:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[1229/130048.264153:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130048.265043:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.\n[1229/130048.276243:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n1276489 bytes written to file /home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE.pdf\n"
+  },
+  {
+    "file": "MAIN_ARTICLE_UK.docx",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.docx",
+      "--reference-doc=/tmp/article122-reference.docx"
+    ],
+    "returncode": 0,
+    "seconds": 1.05,
+    "stderr": ""
+  },
+  {
+    "file": "MAIN_ARTICLE_UK.tex",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.tex",
+      "--pdf-engine=xelatex",
+      "-V",
+      "documentclass=article",
+      "-V",
+      "fontsize=12pt",
+      "-V",
+      "geometry:margin=25mm",
+      "-V",
+      "mainfont=DejaVu Serif",
+      "-V",
+      "sansfont=DejaVu Sans",
+      "-V",
+      "monofont=DejaVu Sans Mono",
+      "-V",
+      "colorlinks=true"
+    ],
+    "returncode": 0,
+    "seconds": 0.34,
+    "stderr": ""
+  },
+  {
+    "file": "MAIN_ARTICLE_UK.html",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.html",
+      "--mathml",
+      "--embed-resources",
+      "--css=/tmp/article122.css",
+      "-M",
+      "toc-title=Зміст"
+    ],
+    "returncode": 0,
+    "seconds": 0.56,
+    "stderr": ""
+  },
+  {
+    "file": "MAIN_ARTICLE_UK.pdf",
+    "renderer": "Chromium native MathML",
+    "command": [
+      "/home/sprite/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+      "--no-sandbox",
+      "--disable-gpu",
+      "--no-pdf-header-footer",
+      "--print-to-pdf=/home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.pdf",
+      "file:///home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1%20bilingual%20deliverables%20-%20Jordan-nine-path%20CCDR%20article/MAIN_ARTICLE_UK.html"
+    ],
+    "returncode": 0,
+    "seconds": 1.03,
+    "stderr": "[1229/130051.581812:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130051.581893:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130051.583100:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130051.583174:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130051.583307:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130051.583334:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop\n[1229/130051.583342:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130051.583350:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130051.599196:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[1229/130051.599251:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.\n[1229/130051.599285:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130051.602430:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices\n[1229/130051.604287:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n1305525 bytes written to file /home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MAIN_ARTICLE_UK.pdf\n"
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT.docx",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.docx",
+      "--reference-doc=/tmp/article122-reference.docx"
+    ],
+    "returncode": 0,
+    "seconds": 0.92,
+    "stderr": ""
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT.tex",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.tex",
+      "--pdf-engine=xelatex",
+      "-V",
+      "documentclass=article",
+      "-V",
+      "fontsize=12pt",
+      "-V",
+      "geometry:margin=25mm",
+      "-V",
+      "mainfont=DejaVu Serif",
+      "-V",
+      "sansfont=DejaVu Sans",
+      "-V",
+      "monofont=DejaVu Sans Mono",
+      "-V",
+      "colorlinks=true"
+    ],
+    "returncode": 0,
+    "seconds": 0.73,
+    "stderr": ""
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT.html",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.html",
+      "--mathml",
+      "--embed-resources",
+      "--css=/tmp/article122.css",
+      "-M",
+      "toc-title=Contents"
+    ],
+    "returncode": 0,
+    "seconds": 1.27,
+    "stderr": ""
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT.pdf",
+    "renderer": "Chromium native MathML",
+    "command": [
+      "/home/sprite/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+      "--no-sandbox",
+      "--disable-gpu",
+      "--no-pdf-header-footer",
+      "--print-to-pdf=/home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.pdf",
+      "file:///home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1%20bilingual%20deliverables%20-%20Jordan-nine-path%20CCDR%20article/MATHEMATICAL_SUPPLEMENT.html"
+    ],
+    "returncode": 0,
+    "seconds": 1.24,
+    "stderr": "[1229/130055.544773:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130055.544887:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130055.546250:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130055.546318:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130055.546473:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130055.546520:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop\n[1229/130055.546535:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130055.546585:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130055.565367:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[1229/130055.565464:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.\n[1229/130055.565534:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130055.565522:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices\n[1229/130055.569616:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n2269564 bytes written to file /home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT.pdf\n"
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT_UK.docx",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.docx",
+      "--reference-doc=/tmp/article122-reference.docx"
+    ],
+    "returncode": 0,
+    "seconds": 0.87,
+    "stderr": ""
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT_UK.tex",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.tex",
+      "--pdf-engine=xelatex",
+      "-V",
+      "documentclass=article",
+      "-V",
+      "fontsize=12pt",
+      "-V",
+      "geometry:margin=25mm",
+      "-V",
+      "mainfont=DejaVu Serif",
+      "-V",
+      "sansfont=DejaVu Sans",
+      "-V",
+      "monofont=DejaVu Sans Mono",
+      "-V",
+      "colorlinks=true"
+    ],
+    "returncode": 0,
+    "seconds": 1.45,
+    "stderr": ""
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT_UK.html",
+    "command": [
+      "pandoc",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.md",
+      "--standalone",
+      "--toc",
+      "--toc-depth=2",
+      "--resource-path=co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article",
+      "-o",
+      "co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.html",
+      "--mathml",
+      "--embed-resources",
+      "--css=/tmp/article122.css",
+      "-M",
+      "toc-title=Зміст"
+    ],
+    "returncode": 0,
+    "seconds": 1.21,
+    "stderr": ""
+  },
+  {
+    "file": "MATHEMATICAL_SUPPLEMENT_UK.pdf",
+    "renderer": "Chromium native MathML",
+    "command": [
+      "/home/sprite/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+      "--no-sandbox",
+      "--disable-gpu",
+      "--no-pdf-header-footer",
+      "--print-to-pdf=/home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.pdf",
+      "file:///home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1%20bilingual%20deliverables%20-%20Jordan-nine-path%20CCDR%20article/MATHEMATICAL_SUPPLEMENT_UK.html"
+    ],
+    "returncode": 0,
+    "seconds": 1.38,
+    "stderr": "[1229/130100.345998:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130100.346084:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130100.347364:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130100.347457:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[1229/130100.347627:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130100.347644:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop\n[1229/130100.347652:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130100.347681:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130100.365888:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[1229/130100.365992:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.\n[1229/130100.366065:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[1229/130100.366529:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices\n[1229/130100.371463:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n2319372 bytes written to file /home/sprite/workspace/co-scientist-outputs/ARTICLE122-R1 bilingual deliverables - Jordan-nine-path CCDR article/MATHEMATICAL_SUPPLEMENT_UK.pdf\n"
+  }
+]
